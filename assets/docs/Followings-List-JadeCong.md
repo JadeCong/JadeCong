@@ -647,6 +647,7 @@ latex3: https://github.com/latex3
 LC044: https://github.com/LC044
 lean-dojo: https://github.com/lean-dojo
 leaningtech: https://github.com/leaningtech
+leanprover-community: https://github.com/leanprover-community
 LeapLabTHU: https://github.com/LeapLabTHU
 learnsyslab: https://github.com/learnsyslab
 LeCAR-Lab: https://github.com/LeCAR-Lab
