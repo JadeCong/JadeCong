@@ -1775,7 +1775,6 @@ Improbable-AI/learning-compliance[main]: https://github.com/Improbable-AI/learni
 Improbable-AI/VisionProTeleop[main]: https://github.com/Improbable-AI/VisionProTeleop.git
 Improbable-AI/walk-these-ways[master]: https://github.com/Improbable-AI/walk-these-ways.git
 imputnet/cobalt[main]: https://github.com/imputnet/cobalt.git
-inarikami/keras-rl2[master]: https://github.com/inarikami/keras-rl2.git
 Inception3D/Easi3R[main]: https://github.com/Inception3D/Easi3R.git
 Inception3D/GenFusion[main]: https://github.com/Inception3D/GenFusion.git
 Inception3D/Motion324[main]: https://github.com/Inception3D/Motion324.git
@@ -2808,7 +2807,9 @@ notvenky/eFlesh[main]: https://github.com/notvenky/eFlesh.git
 NousResearch/hermes-agent[main]: https://github.com/NousResearch/hermes-agent.git
 NousResearch/hermes-agent-self-evolution[main]: https://github.com/NousResearch/hermes-agent-self-evolution.git
 NovaSky-AI/SkyThought[main]: https://github.com/NovaSky-AI/SkyThought.git
-npubird/KnowledgeGraphCourse[master]: https://github.com/npubird/KnowledgeGraphCourse.git
+npubird/KnowledgeGraphCourse[{
+  "message": "Server Error"
+}]: https://github.com/npubird/KnowledgeGraphCourse.git
 nraiden/cofounder[main]: https://github.com/nraiden/cofounder.git
 nssmd/RoboRSI[main]: https://github.com/nssmd/RoboRSI.git
 nstar1125/ShowMak3r[main]: https://github.com/nstar1125/ShowMak3r.git
@@ -3957,6 +3958,7 @@ tatsu-lab/stanford_alpaca[main]: https://github.com/tatsu-lab/stanford_alpaca.gi
 tauri-apps/tauri[dev]: https://github.com/tauri-apps/tauri.git
 TauricResearch/TradingAgents[main]: https://github.com/TauricResearch/TradingAgents.git
 tavily-ai/tavily-python[master]: https://github.com/tavily-ai/tavily-python.git
+taylormcnally/keras-rl2[master]: https://github.com/taylormcnally/keras-rl2.git
 TEA-Lab/DemoGen[master]: https://github.com/TEA-Lab/DemoGen.git
 TEA-Lab/DenseMatcher[master]: https://github.com/TEA-Lab/DenseMatcher.git
 TEA-Lab/Robo-ABC[main]: https://github.com/TEA-Lab/Robo-ABC.git
@@ -4235,6 +4237,7 @@ unified-field-theory-org/animations[main]: https://github.com/unified-field-theo
 unified-field-theory-org/unifiedfieldtheory.cn[main]: https://github.com/unified-field-theory-org/unifiedfieldtheory.cn.git
 unified-force/UniFP[main]: https://github.com/unified-force/UniFP.git
 UniPat-AI/SaaS-Bench[main]: https://github.com/UniPat-AI/SaaS-Bench.git
+unitreerobotics/dex1_1_service[main]: https://github.com/unitreerobotics/dex1_1_service.git
 unitreerobotics/Qmini[main]: https://github.com/unitreerobotics/Qmini.git
 unitreerobotics/unifolm-vla[main]: https://github.com/unitreerobotics/unifolm-vla.git
 unitreerobotics/unifolm-wla[main]: https://github.com/unitreerobotics/unifolm-wla.git
