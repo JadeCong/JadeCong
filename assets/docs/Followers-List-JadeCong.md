@@ -2,6 +2,7 @@
 AhmadJeddi: https://github.com/AhmadJeddi
 AI0228: https://github.com/AI0228
 AlakhiarovSalekh: https://github.com/AlakhiarovSalekh
+Ali-hey-0: https://github.com/Ali-hey-0
 alicevic201610-commits: https://github.com/alicevic201610-commits
 alkutn123-tech: https://github.com/alkutn123-tech
 AnandMayank: https://github.com/AnandMayank
@@ -29,6 +30,7 @@ dirambora: https://github.com/dirambora
 Dvurechensky: https://github.com/Dvurechensky
 erdenekhuu-bot: https://github.com/erdenekhuu-bot
 ggzy12345: https://github.com/ggzy12345
+Git-FED: https://github.com/Git-FED
 gulrehman54: https://github.com/gulrehman54
 Guorandol: https://github.com/Guorandol
 harinadh76: https://github.com/harinadh76
@@ -64,7 +66,6 @@ marjanovicbrane: https://github.com/marjanovicbrane
 markxjackson: https://github.com/markxjackson
 Martian-Array: https://github.com/Martian-Array
 MeriemBoujamza: https://github.com/MeriemBoujamza
-milksense: https://github.com/milksense
 Modelplane01: https://github.com/Modelplane01
 motanelson: https://github.com/motanelson
 n4yand: https://github.com/n4yand
