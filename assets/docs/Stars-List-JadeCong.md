@@ -820,7 +820,7 @@ deepseek-ai/Janus[main]: https://github.com/deepseek-ai/Janus.git
 deepset-ai/haystack[main]: https://github.com/deepset-ai/haystack.git
 deepspeedai/DeepSpeed[master]: https://github.com/deepspeedai/DeepSpeed.git
 deezer/spleeter[master]: https://github.com/deezer/spleeter.git
-DefGuard/defguard[stable/2.x]: https://github.com/DefGuard/defguard.git
+DefGuard/defguard[main]: https://github.com/DefGuard/defguard.git
 defunkt/gist[master]: https://github.com/defunkt/gist.git
 demodiffusion/demodiffusion[main]: https://github.com/demodiffusion/demodiffusion.git
 Dene33/video_to_bvh[master]: https://github.com/Dene33/video_to_bvh.git
@@ -1935,6 +1935,7 @@ JIAjindou/A2A_Flow_Matching[main]: https://github.com/JIAjindou/A2A_Flow_Matchin
 Jiakui/awesome-bert[master]: https://github.com/Jiakui/awesome-bert.git
 jiaming-ai/OpenGeneralist[main]: https://github.com/jiaming-ai/OpenGeneralist.git
 Jianghanxiao/PhysTwin[main]: https://github.com/Jianghanxiao/PhysTwin.git
+Jianghanxiao/PixelCodePolicy[main]: https://github.com/Jianghanxiao/PixelCodePolicy.git
 JiannnH/UniTac-VAE[main]: https://github.com/JiannnH/UniTac-VAE.git
 jianzongwu/DiffSensei[main]: https://github.com/jianzongwu/DiffSensei.git
 JiatianWu/stereo-dso[master]: https://github.com/JiatianWu/stereo-dso.git
@@ -2807,9 +2808,7 @@ notvenky/eFlesh[main]: https://github.com/notvenky/eFlesh.git
 NousResearch/hermes-agent[main]: https://github.com/NousResearch/hermes-agent.git
 NousResearch/hermes-agent-self-evolution[main]: https://github.com/NousResearch/hermes-agent-self-evolution.git
 NovaSky-AI/SkyThought[main]: https://github.com/NovaSky-AI/SkyThought.git
-npubird/KnowledgeGraphCourse[{
-  "message": "Server Error"
-}]: https://github.com/npubird/KnowledgeGraphCourse.git
+npubird/KnowledgeGraphCourse[master]: https://github.com/npubird/KnowledgeGraphCourse.git
 nraiden/cofounder[main]: https://github.com/nraiden/cofounder.git
 nssmd/RoboRSI[main]: https://github.com/nssmd/RoboRSI.git
 nstar1125/ShowMak3r[main]: https://github.com/nstar1125/ShowMak3r.git
