@@ -187,7 +187,6 @@ Alpha-VLLM/Lumina-mGPT[main]: https://github.com/Alpha-VLLM/Lumina-mGPT.git
 alphacep/vosk-api[master]: https://github.com/alphacep/vosk-api.git
 als3453/Collection_TianYa[main]: https://github.com/als3453/Collection_TianYa.git
 alshedivat/al-folio[main]: https://github.com/alshedivat/al-folio.git
-alvinreal/awesome-opensource-ai[main]: https://github.com/alvinreal/awesome-opensource-ai.git
 AlwaySleepy/Garment-Pile[main]: https://github.com/AlwaySleepy/Garment-Pile.git
 alyssaq/hough_transform[master]: https://github.com/alyssaq/hough_transform.git
 alyssaxuu/screenity[master]: https://github.com/alyssaxuu/screenity.git
@@ -439,6 +438,7 @@ benelot/pybullet-gym[master]: https://github.com/benelot/pybullet-gym.git
 benmahr/huaweimind[master]: https://github.com/benmahr/huaweimind.git
 benpry/why-think-step-by-step[main]: https://github.com/benpry/why-think-step-by-step.git
 BEPb/BEPb[main]: https://github.com/BEPb/BEPb.git
+berkegokmen1/contrastive-direction-steering[main]: https://github.com/berkegokmen1/contrastive-direction-steering.git
 BerkeleyAutomation/dex-net[master]: https://github.com/BerkeleyAutomation/dex-net.git
 BerkeleyAutomation/HIL-MT[master]: https://github.com/BerkeleyAutomation/HIL-MT.git
 BerkeleyAutomation/robodm[main]: https://github.com/BerkeleyAutomation/robodm.git
@@ -3450,6 +3450,7 @@ Rice-RobotPI-Lab/ManiDreams[main]: https://github.com/Rice-RobotPI-Lab/ManiDream
 ricequant/rqalpha[master]: https://github.com/ricequant/rqalpha.git
 richards199999/Thinking-Claude[main]: https://github.com/richards199999/Thinking-Claude.git
 ricmua/ros_force_dimension[main]: https://github.com/ricmua/ros_force_dimension.git
+Rion-Wu-tech/wechat-intelligence-hub[main]: https://github.com/Rion-Wu-tech/wechat-intelligence-hub.git
 ripienaar/free-for-dev[master]: https://github.com/ripienaar/free-for-dev.git
 ripl/ManipulationBenchmarkAudit[main]: https://github.com/ripl/ManipulationBenchmarkAudit.git
 riscv/riscv-isa-manual[main]: https://github.com/riscv/riscv-isa-manual.git
@@ -3626,12 +3627,12 @@ Sage-PhysicalAI/Humanoid-Goalkeeper[main]: https://github.com/Sage-PhysicalAI/Hu
 Sage-PhysicalAI/Infinite-Mobility[main]: https://github.com/Sage-PhysicalAI/Infinite-Mobility.git
 Sage-PhysicalAI/InternScenes[main]: https://github.com/Sage-PhysicalAI/InternScenes.git
 Sage-PhysicalAI/InternUtopia[main]: https://github.com/Sage-PhysicalAI/InternUtopia.git
-Sage-PhysicalAI/InternVLA-A-series[master]: https://github.com/Sage-PhysicalAI/InternVLA-A-series.git
 Sage-PhysicalAI/InternW0-Delta[main]: https://github.com/Sage-PhysicalAI/InternW0-Delta.git
 Sage-PhysicalAI/NavDP[master]: https://github.com/Sage-PhysicalAI/NavDP.git
 Sage-PhysicalAI/OpenHomie[main]: https://github.com/Sage-PhysicalAI/OpenHomie.git
 Sage-PhysicalAI/PointLLM[master]: https://github.com/Sage-PhysicalAI/PointLLM.git
 Sage-PhysicalAI/RoboSplat[main]: https://github.com/Sage-PhysicalAI/RoboSplat.git
+Sage-PhysicalAI/SageVLA-A-series[master]: https://github.com/Sage-PhysicalAI/SageVLA-A-series.git
 Sage-PhysicalAI/SIM1[main]: https://github.com/Sage-PhysicalAI/SIM1.git
 Sage-PhysicalAI/UltraDexGrasp[main]: https://github.com/Sage-PhysicalAI/UltraDexGrasp.git
 Sage-PhysicalAI/UniHSI[main]: https://github.com/Sage-PhysicalAI/UniHSI.git
@@ -3773,6 +3774,7 @@ sindresorhus/awesome-chatgpt[main]: https://github.com/sindresorhus/awesome-chat
 sindresorhus/awesome-nodejs[main]: https://github.com/sindresorhus/awesome-nodejs.git
 sipeed/picoclaw[main]: https://github.com/sipeed/picoclaw.git
 SizheAn/PanoHead[main]: https://github.com/SizheAn/PanoHead.git
+sjauhri/simsure[main]: https://github.com/sjauhri/simsure.git
 SJTU-ViSYS/Ground-Fusion[main]: https://github.com/SJTU-ViSYS/Ground-Fusion.git
 sjzar/chatlog[main]: https://github.com/sjzar/chatlog.git
 Skevinci/coordex[main]: https://github.com/Skevinci/coordex.git
@@ -4127,6 +4129,7 @@ tomwhite/hadoop-book[master]: https://github.com/tomwhite/hadoop-book.git
 tonhowtf/omniget[main]: https://github.com/tonhowtf/omniget.git
 TonyRobotics/RoboWare[master]: https://github.com/TonyRobotics/RoboWare.git
 TonyRobotics/RoboWare-Studio[master]: https://github.com/TonyRobotics/RoboWare-Studio.git
+tonyzedginidze/awesome-opensource-ai[main]: https://github.com/tonyzedginidze/awesome-opensource-ai.git
 tonyzhaozh/act[main]: https://github.com/tonyzhaozh/act.git
 tonyzhaozh/aloha[main]: https://github.com/tonyzhaozh/aloha.git
 TOPReward/TOPReward[main]: https://github.com/TOPReward/TOPReward.git
@@ -4392,6 +4395,7 @@ wechat-miniprogram/miniprogram-demo[master]: https://github.com/wechat-miniprogr
 weekend-project-space/top-rss-list[main]: https://github.com/weekend-project-space/top-rss-list.git
 weekgoodday/LagMemo[main]: https://github.com/weekgoodday/LagMemo.git
 weiaicunzai/pytorch-cifar100[master]: https://github.com/weiaicunzai/pytorch-cifar100.git
+WeichenFan/LEAP[main]: https://github.com/WeichenFan/LEAP.git
 weichengkuo/DeepBox[master]: https://github.com/weichengkuo/DeepBox.git
 WEIFENG2333/VideoCaptioner[master]: https://github.com/WEIFENG2333/VideoCaptioner.git
 weijielyu/FaceLift[main]: https://github.com/weijielyu/FaceLift.git
