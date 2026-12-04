@@ -1399,6 +1399,7 @@ webfansplz: https://github.com/webfansplz
 webmachinelearning: https://github.com/webmachinelearning
 webpro: https://github.com/webpro
 weiaicunzai: https://github.com/weiaicunzai
+WeichenFan: https://github.com/WeichenFan
 WEIFENG2333: https://github.com/WEIFENG2333
 WenjiaWang0312: https://github.com/WenjiaWang0312
 wesbos: https://github.com/wesbos
