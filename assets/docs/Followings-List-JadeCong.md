@@ -713,7 +713,7 @@ makerspet: https://github.com/makerspet
 MakeYourPet: https://github.com/MakeYourPet
 malik-group: https://github.com/malik-group
 MandiZhao: https://github.com/MandiZhao
-mangdangroboticsclub: https://github.com/mangdangroboticsclub
+mangdangrobotics-admin: https://github.com/mangdangrobotics-admin
 ManimCommunity: https://github.com/ManimCommunity
 ManipulationNet: https://github.com/ManipulationNet
 mannaandpoem: https://github.com/mannaandpoem
