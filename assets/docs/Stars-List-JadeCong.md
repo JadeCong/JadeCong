@@ -25,7 +25,7 @@
 3Top/word2vec-api[master]: https://github.com/3Top/word2vec-api.git
 567-labs/instructor[main]: https://github.com/567-labs/instructor.git
 6174/comflowy[main]: https://github.com/6174/comflowy.git
-666ghj/BettaFish[main]: https://github.com/666ghj/BettaFish.git
+666ghj/BettaFish[announcement]: https://github.com/666ghj/BettaFish.git
 666ghj/MiroFish[main]: https://github.com/666ghj/MiroFish.git
 6cyc6/gausstwin[main]: https://github.com/6cyc6/gausstwin.git
 78/xiaozhi-esp32[main]: https://github.com/78/xiaozhi-esp32.git
@@ -908,7 +908,7 @@ dragonbook/V2V-PoseNet-pytorch[master]: https://github.com/dragonbook/V2V-PoseNe
 dragonfly90/mxnet_Realtime_Multi-Person_Pose_Estimation[master]: https://github.com/dragonfly90/mxnet_Realtime_Multi-Person_Pose_Estimation.git
 dragonflydb/dragonfly[main]: https://github.com/dragonflydb/dragonfly.git
 Drassil/git-wiki[gh-pages]: https://github.com/Drassil/git-wiki.git
-DravenALG/awesome-vla-wam[main]: https://github.com/DravenALG/awesome-vla-wam.git
+DravenALG/awesome-rua-vla-wam[main]: https://github.com/DravenALG/awesome-rua-vla-wam.git
 DreamTechAI/Direct3D-S2[main]: https://github.com/DreamTechAI/Direct3D-S2.git
 dreamzero0/dreamzero[main]: https://github.com/dreamzero0/dreamzero.git
 Drexubery/ViewCrafter[main]: https://github.com/Drexubery/ViewCrafter.git
@@ -1073,6 +1073,7 @@ exo-explore/exo[main]: https://github.com/exo-explore/exo.git
 exo-explore/llama98.c[win98]: https://github.com/exo-explore/llama98.c.git
 exo-explore/mlx-bitnet[main]: https://github.com/exo-explore/mlx-bitnet.git
 exodrifter/unity-python[master]: https://github.com/exodrifter/unity-python.git
+exploreing2333/RoC[main]: https://github.com/exploreing2333/RoC.git
 Eyeline-Labs/Go-with-the-Flow[main]: https://github.com/Eyeline-Labs/Go-with-the-Flow.git
 eyyub/tensorflow-pix2pix[master]: https://github.com/eyyub/tensorflow-pix2pix.git
 Ezharjan/AcademicGPT[master]: https://github.com/Ezharjan/AcademicGPT.git
@@ -2395,8 +2396,8 @@ MakrSas/ios-topaz[topaz]: https://github.com/MakrSas/ios-topaz.git
 malik-group/do-as-i-do[main]: https://github.com/malik-group/do-as-i-do.git
 MandiZhao/dexmachina[main]: https://github.com/MandiZhao/dexmachina.git
 MandiZhao/robot-collab[main]: https://github.com/MandiZhao/robot-collab.git
-mangdangroboticsclub/mini_pupper[main]: https://github.com/mangdangroboticsclub/mini_pupper.git
-mangdangroboticsclub/mini_pupper_ros[ros2-dev]: https://github.com/mangdangroboticsclub/mini_pupper_ros.git
+mangdangroboticsclub/mini-pupper-ros[ros2-dev]: https://github.com/mangdangroboticsclub/mini-pupper-ros.git
+mangdangroboticsclub/minipupper[main]: https://github.com/mangdangroboticsclub/minipupper.git
 manicman1999/StyleGAN-Keras[master]: https://github.com/manicman1999/StyleGAN-Keras.git
 ManimCommunity/manim[main]: https://github.com/ManimCommunity/manim.git
 ManipTrans/ManipTrans[main]: https://github.com/ManipTrans/ManipTrans.git
@@ -2716,7 +2717,7 @@ n8n-io/n8n[master]: https://github.com/n8n-io/n8n.git
 NaiboWang/EasySpider[master]: https://github.com/NaiboWang/EasySpider.git
 nakamotoo/dsrl_pi0[main]: https://github.com/nakamotoo/dsrl_pi0.git
 naklecha/llama3-from-scratch[main]: https://github.com/naklecha/llama3-from-scratch.git
-NanmiCoder/MediaCrawler[main]: https://github.com/NanmiCoder/MediaCrawler.git
+NanmiCoder/MediaCrawler[deprecated]: https://github.com/NanmiCoder/MediaCrawler.git
 nanobrowser/nanobrowser[master]: https://github.com/nanobrowser/nanobrowser.git
 nanocoai/nanoclaw[main]: https://github.com/nanocoai/nanoclaw.git
 NapthaAI/automcp[main]: https://github.com/NapthaAI/automcp.git
@@ -3501,7 +3502,9 @@ RoboMME/robomme_benchmark[main]: https://github.com/RoboMME/robomme_benchmark.gi
 RoboMME/robomme_policy_learning[main]: https://github.com/RoboMME/robomme_policy_learning.git
 roboninecom/STS32XX-Firmware[main]: https://github.com/roboninecom/STS32XX-Firmware.git
 RoboOpus/ACG-WAM[main]: https://github.com/RoboOpus/ACG-WAM.git
+Roboparty/PartyMimic[main]: https://github.com/Roboparty/PartyMimic.git
 Roboparty/Party_OS[main]: https://github.com/Roboparty/Party_OS.git
+Roboparty/RoboHome[main]: https://github.com/Roboparty/RoboHome.git
 Roboparty/roboparty_deploy[main]: https://github.com/Roboparty/roboparty_deploy.git
 Roboparty/roboparty_train[main]: https://github.com/Roboparty/roboparty_train.git
 Roboparty/roboto_origin[main]: https://github.com/Roboparty/roboto_origin.git
@@ -4338,6 +4341,7 @@ vlad-ds/whisper-keyboard[main]: https://github.com/vlad-ds/whisper-keyboard.git
 vLAR-group/PhysInOne[main]: https://github.com/vLAR-group/PhysInOne.git
 vlfeat/matconvnet[master]: https://github.com/vlfeat/matconvnet.git
 vllm-project/vllm[main]: https://github.com/vllm-project/vllm.git
+vlm-as-policy/RoMA[main]: https://github.com/vlm-as-policy/RoMA.git
 vnpy/vnpy[master]: https://github.com/vnpy/vnpy.git
 vnpy/vnpy_ctp[main]: https://github.com/vnpy/vnpy_ctp.git
 voideditor/void[main]: https://github.com/voideditor/void.git
@@ -4746,6 +4750,7 @@ ZXP-S-works/EquAct[ICLR2026]: https://github.com/ZXP-S-works/EquAct.git
 ZXP-S-works/SE2-equivariant-grasp-learning[main]: https://github.com/ZXP-S-works/SE2-equivariant-grasp-learning.git
 ZXP-S-works/Vision_Force_Estimation[main]: https://github.com/ZXP-S-works/Vision_Force_Estimation.git
 zxzm-zak/FastUMI_Data[main]: https://github.com/zxzm-zak/FastUMI_Data.git
+zyjOrz/FineDex[main]: https://github.com/zyjOrz/FineDex.git
 ZyperWave/ZyperWinOptimize[main]: https://github.com/ZyperWave/ZyperWinOptimize.git
 zyronon/TypeWords[master]: https://github.com/zyronon/TypeWords.git
 ZZongzheng0918/Morpheus-Hardware[main]: https://github.com/ZZongzheng0918/Morpheus-Hardware.git
