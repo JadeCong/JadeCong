@@ -2510,6 +2510,7 @@ mickael-kerjean/filestash[master]: https://github.com/mickael-kerjean/filestash.
 micro-editor/micro[master]: https://github.com/micro-editor/micro.git
 micro-ROS/micro_ros_arduino[kilted]: https://github.com/micro-ROS/micro_ros_arduino.git
 micro-ROS/micro_ros_setup[kilted]: https://github.com/micro-ROS/micro_ros_setup.git
+microfactorycom/SimpleAutomation[main]: https://github.com/microfactorycom/SimpleAutomation.git
 microsoft/AI-For-Beginners[main]: https://github.com/microsoft/AI-For-Beginners.git
 microsoft/AI-System[main]: https://github.com/microsoft/AI-System.git
 microsoft/AirSim[main]: https://github.com/microsoft/AirSim.git
@@ -3765,7 +3766,6 @@ simoninithomas/Deep_reinforcement_learning_Course[master]: https://github.com/si
 simontomaskarlsson/CycleGAN-Keras[master]: https://github.com/simontomaskarlsson/CycleGAN-Keras.git
 simonwan1980/A-flexible-new-technique-for-camera-calibration[master]: https://github.com/simonwan1980/A-flexible-new-technique-for-camera-calibration.git
 Simple-Efficient/RL-Factory[main]: https://github.com/Simple-Efficient/RL-Factory.git
-SimpleAutomationOrg/SimpleAutomation[main]: https://github.com/SimpleAutomationOrg/SimpleAutomation.git
 simpler-env/SimplerEnv[main]: https://github.com/simpler-env/SimplerEnv.git
 simstudioai/sim[main]: https://github.com/simstudioai/sim.git
 simular-ai/Agent-S[main]: https://github.com/simular-ai/Agent-S.git
