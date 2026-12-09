@@ -744,6 +744,7 @@ metadriverse: https://github.com/metadriverse
 MetaMask: https://github.com/MetaMask
 michaelyuancb: https://github.com/michaelyuancb
 micro-ROS: https://github.com/micro-ROS
+microfactorycom: https://github.com/microfactorycom
 microsoft: https://github.com/microsoft
 mindsdb: https://github.com/mindsdb
 MineDojo: https://github.com/MineDojo
@@ -1152,7 +1153,6 @@ Significant-Gravitas: https://github.com/Significant-Gravitas
 SIGRobotics-UIUC: https://github.com/SIGRobotics-UIUC
 sihyun-yu: https://github.com/sihyun-yu
 Simple-Efficient: https://github.com/Simple-Efficient
-SimpleAutomationOrg: https://github.com/SimpleAutomationOrg
 simpler-env: https://github.com/simpler-env
 simstudioai: https://github.com/simstudioai
 simular-ai: https://github.com/simular-ai
