@@ -9,7 +9,7 @@
 1989Ryan/Semantic_SLAM[master]: https://github.com/1989Ryan/Semantic_SLAM.git
 1c7/chinese-independent-developer[master]: https://github.com/1c7/chinese-independent-developer.git
 1Panel-dev/1Panel[dev-v2]: https://github.com/1Panel-dev/1Panel.git
-1Panel-dev/MaxKB[v2]: https://github.com/1Panel-dev/MaxKB.git
+1Panel-dev/MaxKB[v3]: https://github.com/1Panel-dev/MaxKB.git
 20tab/bvh-python[master]: https://github.com/20tab/bvh-python.git
 20tab/UnrealEnginePython[master]: https://github.com/20tab/UnrealEnginePython.git
 21st-dev/magic-mcp[main]: https://github.com/21st-dev/magic-mcp.git
@@ -820,7 +820,7 @@ deepseek-ai/Janus[main]: https://github.com/deepseek-ai/Janus.git
 deepset-ai/haystack[main]: https://github.com/deepset-ai/haystack.git
 deepspeedai/DeepSpeed[master]: https://github.com/deepspeedai/DeepSpeed.git
 deezer/spleeter[master]: https://github.com/deezer/spleeter.git
-DefGuard/defguard[main]: https://github.com/DefGuard/defguard.git
+DefGuard/defguard[stable/2.x]: https://github.com/DefGuard/defguard.git
 defunkt/gist[master]: https://github.com/defunkt/gist.git
 demodiffusion/demodiffusion[main]: https://github.com/demodiffusion/demodiffusion.git
 Dene33/video_to_bvh[master]: https://github.com/Dene33/video_to_bvh.git
@@ -2399,6 +2399,7 @@ MandiZhao/robot-collab[main]: https://github.com/MandiZhao/robot-collab.git
 mangdangroboticsclub/mini-pupper-ros[ros2-dev]: https://github.com/mangdangroboticsclub/mini-pupper-ros.git
 mangdangroboticsclub/minipupper[main]: https://github.com/mangdangroboticsclub/minipupper.git
 manicman1999/StyleGAN-Keras[master]: https://github.com/manicman1999/StyleGAN-Keras.git
+manifoldai-research/R2SI[main]: https://github.com/manifoldai-research/R2SI.git
 ManimCommunity/manim[main]: https://github.com/ManimCommunity/manim.git
 ManipTrans/ManipTrans[main]: https://github.com/ManipTrans/ManipTrans.git
 manipulate-in-dream/MinD[main]: https://github.com/manipulate-in-dream/MinD.git
@@ -3195,6 +3196,7 @@ PeterH0323/Streamer-Sales[main]: https://github.com/PeterH0323/Streamer-Sales.gi
 PeterL1n/BackgroundMattingV2[master]: https://github.com/PeterL1n/BackgroundMattingV2.git
 PetoiCamp/OpenCat-Quadruped-Robot[main]: https://github.com/PetoiCamp/OpenCat-Quadruped-Robot.git
 PetoiCamp/OpenCatEsp32-Quadruped-Robot[main]: https://github.com/PetoiCamp/OpenCatEsp32-Quadruped-Robot.git
+PhanesAI/TouchWAM[main]: https://github.com/PhanesAI/TouchWAM.git
 Phantom-video/HuMo[main]: https://github.com/Phantom-video/HuMo.git
 Phantom-video/Phantom[main]: https://github.com/Phantom-video/Phantom.git
 philc/vimium[master]: https://github.com/philc/vimium.git
@@ -3476,8 +3478,12 @@ robbyant-research/LeviTor[main]: https://github.com/robbyant-research/LeviTor.gi
 robbyant-research/MagicQuill[main]: https://github.com/robbyant-research/MagicQuill.git
 robbyant-research/Zero-WAM[main]: https://github.com/robbyant-research/Zero-WAM.git
 Robbyant/lingbot-map[main]: https://github.com/Robbyant/lingbot-map.git
+Robbyant/lingbot-map-v2[main]: https://github.com/Robbyant/lingbot-map-v2.git
+Robbyant/lingbot-touch[main]: https://github.com/Robbyant/lingbot-touch.git
+Robbyant/lingbot-vision[main]: https://github.com/Robbyant/lingbot-vision.git
 Robbyant/lingbot-vla[main]: https://github.com/Robbyant/lingbot-vla.git
 Robbyant/lingbot-vla-v2[main]: https://github.com/Robbyant/lingbot-vla-v2.git
+Robbyant/lingbot-world-v2[main]: https://github.com/Robbyant/lingbot-world-v2.git
 robcog-iai/RobCoG[dev]: https://github.com/robcog-iai/RobCoG.git
 robcog-iai/URoboSim-depr[master]: https://github.com/robcog-iai/URoboSim-depr.git
 robcog-iai/URoboVision[master]: https://github.com/robcog-iai/URoboVision.git
@@ -3526,6 +3532,7 @@ robot-agent-exploration/skills-lib[main]: https://github.com/robot-agent-explora
 robot-learning-co/trlc-dk1[main]: https://github.com/robot-learning-co/trlc-dk1.git
 Robot-MA/manipulate-anything[main]: https://github.com/Robot-MA/manipulate-anything.git
 Robot-VLAs/RoboVLMs[main]: https://github.com/Robot-VLAs/RoboVLMs.git
+robota-ai/robota[main]: https://github.com/robota-ai/robota.git
 RobotControlStack/robot-control-stack[master]: https://github.com/RobotControlStack/robot-control-stack.git
 robotdrummer/robotdrummer.github.io[main]: https://github.com/robotdrummer/robotdrummer.github.io.git
 roboterax/humanoid-gym[main]: https://github.com/roboterax/humanoid-gym.git
