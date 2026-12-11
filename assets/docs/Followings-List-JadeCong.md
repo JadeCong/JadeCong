@@ -714,6 +714,7 @@ MakeYourPet: https://github.com/MakeYourPet
 malik-group: https://github.com/malik-group
 MandiZhao: https://github.com/MandiZhao
 mangdangrobotics-admin: https://github.com/mangdangrobotics-admin
+manifoldai-research: https://github.com/manifoldai-research
 ManimCommunity: https://github.com/ManimCommunity
 ManipulationNet: https://github.com/ManipulationNet
 mannaandpoem: https://github.com/mannaandpoem
@@ -963,6 +964,7 @@ pesser: https://github.com/pesser
 petercorke: https://github.com/petercorke
 PetoiCamp: https://github.com/PetoiCamp
 pewdiepie-archdaemon: https://github.com/pewdiepie-archdaemon
+PhanesAI: https://github.com/PhanesAI
 Phantom-video: https://github.com/Phantom-video
 PhyAgentOS-dev: https://github.com/PhyAgentOS-dev
 PhyScene: https://github.com/PhyScene
@@ -1083,6 +1085,7 @@ robosimstudio: https://github.com/robosimstudio
 RoboStack: https://github.com/RoboStack
 robot-agent-exploration: https://github.com/robot-agent-exploration
 Robot-VLAs: https://github.com/Robot-VLAs
+robota-ai: https://github.com/robota-ai
 RobotControlStack: https://github.com/RobotControlStack
 roboterax: https://github.com/roboterax
 ROBOTIS-GIT: https://github.com/ROBOTIS-GIT
