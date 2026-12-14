@@ -18,6 +18,7 @@ actions: https://github.com/actions
 AdaptiveMotorControlLab: https://github.com/AdaptiveMotorControlLab
 addyosmani: https://github.com/addyosmani
 aden-hive: https://github.com/aden-hive
+adham-elarabawy: https://github.com/adham-elarabawy
 adobe: https://github.com/adobe
 affaan-m: https://github.com/affaan-m
 ag-ui-protocol: https://github.com/ag-ui-protocol
@@ -314,6 +315,7 @@ doxygen: https://github.com/doxygen
 DrJimFan: https://github.com/DrJimFan
 droid-dataset: https://github.com/droid-dataset
 dtyq: https://github.com/dtyq
+duckietown: https://github.com/duckietown
 duixcom: https://github.com/duixcom
 duongductrong: https://github.com/duongductrong
 duplicati: https://github.com/duplicati
@@ -390,6 +392,7 @@ FlagOpen: https://github.com/FlagOpen
 flexivrobotics: https://github.com/flexivrobotics
 flix-pro: https://github.com/flix-pro
 floodsung: https://github.com/floodsung
+FlorianWilk: https://github.com/FlorianWilk
 flow-diffusion: https://github.com/flow-diffusion
 FlowiseAI: https://github.com/FlowiseAI
 flutter: https://github.com/flutter
@@ -714,6 +717,7 @@ MakeYourPet: https://github.com/MakeYourPet
 malik-group: https://github.com/malik-group
 MandiZhao: https://github.com/MandiZhao
 mangdangrobotics-admin: https://github.com/mangdangrobotics-admin
+mangdangroboticsclub: https://github.com/mangdangroboticsclub
 manifoldai-research: https://github.com/manifoldai-research
 ManimCommunity: https://github.com/ManimCommunity
 ManipulationNet: https://github.com/ManipulationNet
@@ -754,6 +758,7 @@ Mininglamp-AI: https://github.com/Mininglamp-AI
 MINT-SJTU: https://github.com/MINT-SJTU
 Mintplex-Labs: https://github.com/Mintplex-Labs
 MiroMindAI: https://github.com/MiroMindAI
+MirroS-Lab: https://github.com/MirroS-Lab
 MisaZhu: https://github.com/MisaZhu
 mishmanners: https://github.com/mishmanners
 MISTLab: https://github.com/MISTLab
@@ -807,6 +812,7 @@ nanocoai: https://github.com/nanocoai
 NapthaAI: https://github.com/NapthaAI
 nasa: https://github.com/nasa
 nashsu: https://github.com/nashsu
+Nate711: https://github.com/Nate711
 NationalSecurityAgency: https://github.com/NationalSecurityAgency
 naver: https://github.com/naver
 NawfalMotii79: https://github.com/NawfalMotii79
@@ -869,6 +875,7 @@ NvPhysX: https://github.com/NvPhysX
 nvpro-samples: https://github.com/nvpro-samples
 nyu-systems: https://github.com/nyu-systems
 OAI: https://github.com/OAI
+ob-f: https://github.com/ob-f
 obra: https://github.com/obra
 octo-models: https://github.com/octo-models
 okalachev: https://github.com/okalachev
@@ -883,6 +890,7 @@ onuratakan: https://github.com/onuratakan
 open-compass: https://github.com/open-compass
 open-dynamic-robot-initiative: https://github.com/open-dynamic-robot-initiative
 open-gigaai: https://github.com/open-gigaai
+Open-Hardware-Leaders: https://github.com/Open-Hardware-Leaders
 Open-Industry-Project: https://github.com/Open-Industry-Project
 open-mmlab: https://github.com/open-mmlab
 Open-RUA: https://github.com/Open-RUA
@@ -940,6 +948,7 @@ orocos: https://github.com/orocos
 OS-Copilot: https://github.com/OS-Copilot
 osudrl: https://github.com/osudrl
 OtterMind: https://github.com/OtterMind
+OttoDIY: https://github.com/OttoDIY
 ourongxing: https://github.com/ourongxing
 overleaf: https://github.com/overleaf
 overtake: https://github.com/overtake
@@ -970,6 +979,7 @@ PhyAgentOS-dev: https://github.com/PhyAgentOS-dev
 PhyScene: https://github.com/PhyScene
 Physical-Intelligence: https://github.com/Physical-Intelligence
 physical-superintelligence-lab: https://github.com/physical-superintelligence-lab
+pib-rocks: https://github.com/pib-rocks
 Picrew: https://github.com/Picrew
 Picsart-AI-Research: https://github.com/Picsart-AI-Research
 pika: https://github.com/pika
@@ -1057,6 +1067,7 @@ requarks: https://github.com/requarks
 rerun-io: https://github.com/rerun-io
 RethinkRobotics: https://github.com/RethinkRobotics
 rhgao: https://github.com/rhgao
+Rhoban: https://github.com/Rhoban
 rhymes-ai: https://github.com/rhymes-ai
 Rice-RobotPI-Lab: https://github.com/Rice-RobotPI-Lab
 richards199999: https://github.com/richards199999
@@ -1394,6 +1405,7 @@ wangshusen: https://github.com/wangshusen
 wangzhe3224: https://github.com/wangzhe3224
 warpdotdev: https://github.com/warpdotdev
 wasp-lang: https://github.com/wasp-lang
+waveshareteam: https://github.com/waveshareteam
 wavetermdev: https://github.com/wavetermdev
 waylau: https://github.com/waylau
 wazuh: https://github.com/wazuh
