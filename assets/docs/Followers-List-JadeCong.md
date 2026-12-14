@@ -15,7 +15,6 @@ BEPb: https://github.com/BEPb
 BigM25: https://github.com/BigM25
 binj2901-commits: https://github.com/binj2901-commits
 bludnic: https://github.com/bludnic
-buraksocial: https://github.com/buraksocial
 Cameleon3D: https://github.com/Cameleon3D
 Carrington-dev: https://github.com/Carrington-dev
 chenchy: https://github.com/chenchy
@@ -37,10 +36,10 @@ Hengle: https://github.com/Hengle
 heyogeshcode: https://github.com/heyogeshcode
 hgh752362-max: https://github.com/hgh752362-max
 hmzgtl16: https://github.com/hmzgtl16
+huanchain: https://github.com/huanchain
 humayrakhanomrime: https://github.com/humayrakhanomrime
 idimetrix: https://github.com/idimetrix
 IDouble: https://github.com/IDouble
-infinityabundance: https://github.com/infinityabundance
 ipqwery: https://github.com/ipqwery
 ishandutta2007: https://github.com/ishandutta2007
 itsKayWat: https://github.com/itsKayWat
@@ -56,6 +55,7 @@ justicelee: https://github.com/justicelee
 Kalidshere: https://github.com/Kalidshere
 Knighthood2001: https://github.com/Knighthood2001
 kpopdev: https://github.com/kpopdev
+Kwynto: https://github.com/Kwynto
 Liangdacai: https://github.com/Liangdacai
 LiTaobate: https://github.com/LiTaobate
 lodhik9: https://github.com/lodhik9
@@ -65,7 +65,6 @@ markxjackson: https://github.com/markxjackson
 Martian-Array: https://github.com/Martian-Array
 MeriemBoujamza: https://github.com/MeriemBoujamza
 Modelplane01: https://github.com/Modelplane01
-motanelson: https://github.com/motanelson
 n4yand: https://github.com/n4yand
 nelbeu: https://github.com/nelbeu
 neon-x-hub: https://github.com/neon-x-hub
