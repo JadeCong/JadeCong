@@ -100,6 +100,7 @@ arm-education: https://github.com/arm-education
 ARM-software: https://github.com/ARM-software
 armankhondker: https://github.com/armankhondker
 ARMmbed: https://github.com/ARMmbed
+ARXroboticsX: https://github.com/ARXroboticsX
 ashawkey: https://github.com/ashawkey
 ashish-kmr: https://github.com/ashish-kmr
 ashishkumar30: https://github.com/ashishkumar30
@@ -240,6 +241,7 @@ cool-team-official: https://github.com/cool-team-official
 CopilotKit: https://github.com/CopilotKit
 CoppeliaRobotics: https://github.com/CoppeliaRobotics
 corbt: https://github.com/corbt
+Covex-Code: https://github.com/Covex-Code
 coze-dev: https://github.com/coze-dev
 cremebrule: https://github.com/cremebrule
 crewAIInc: https://github.com/crewAIInc
@@ -526,6 +528,7 @@ humaan-ai: https://github.com/humaan-ai
 HumaRobotics: https://github.com/HumaRobotics
 Huxpro: https://github.com/Huxpro
 HVision-NKU: https://github.com/HVision-NKU
+hybridgroup: https://github.com/hybridgroup
 HybridRobotics: https://github.com/HybridRobotics
 hyfydy: https://github.com/hyfydy
 hyparxis: https://github.com/hyparxis
@@ -571,6 +574,7 @@ jackwener: https://github.com/jackwener
 janishar: https://github.com/janishar
 jart: https://github.com/jart
 JasonJZLiu: https://github.com/JasonJZLiu
+JavierIH: https://github.com/JavierIH
 jaywcjlove: https://github.com/jaywcjlove
 jbiaojerry: https://github.com/jbiaojerry
 jc-bao: https://github.com/jc-bao
@@ -589,6 +593,7 @@ jingweiz: https://github.com/jingweiz
 jingyaogong: https://github.com/jingyaogong
 joaomdmoura: https://github.com/joaomdmoura
 jobbole: https://github.com/jobbole
+johnchoi313: https://github.com/johnchoi313
 jonyzhang2023: https://github.com/jonyzhang2023
 joschu: https://github.com/joschu
 jslee02: https://github.com/jslee02
@@ -710,6 +715,7 @@ magic-quill: https://github.com/magic-quill
 magic-research: https://github.com/magic-research
 MAGICLAB-NUS: https://github.com/MAGICLAB-NUS
 MagicMirrorOrg: https://github.com/MagicMirrorOrg
+magnitudedev: https://github.com/magnitudedev
 maillab: https://github.com/maillab
 majacinka: https://github.com/majacinka
 makerspet: https://github.com/makerspet
@@ -754,6 +760,7 @@ microsoft: https://github.com/microsoft
 mindsdb: https://github.com/mindsdb
 MineDojo: https://github.com/MineDojo
 mingukkang: https://github.com/mingukkang
+MiniMax-AI: https://github.com/MiniMax-AI
 Mininglamp-AI: https://github.com/Mininglamp-AI
 MINT-SJTU: https://github.com/MINT-SJTU
 Mintplex-Labs: https://github.com/Mintplex-Labs
@@ -800,6 +807,7 @@ MuShibo: https://github.com/MuShibo
 musistudio: https://github.com/musistudio
 MVIG-SJTU: https://github.com/MVIG-SJTU
 MyoHub: https://github.com/MyoHub
+MyRobotLab: https://github.com/MyRobotLab
 myshell-ai: https://github.com/myshell-ai
 mysql: https://github.com/mysql
 mysqljs: https://github.com/mysqljs
@@ -991,6 +999,7 @@ PKU-EPIC: https://github.com/PKU-EPIC
 PKU-MARL: https://github.com/PKU-MARL
 PKU-YuanGroup: https://github.com/PKU-YuanGroup
 PLAN-Lab: https://github.com/PLAN-Lab
+plenprojectcompany: https://github.com/plenprojectcompany
 PlotJuggler: https://github.com/PlotJuggler
 pollen-robotics: https://github.com/pollen-robotics
 poloclub: https://github.com/poloclub
@@ -1166,6 +1175,7 @@ ShuoYangRobotics: https://github.com/ShuoYangRobotics
 Significant-Gravitas: https://github.com/Significant-Gravitas
 SIGRobotics-UIUC: https://github.com/SIGRobotics-UIUC
 sihyun-yu: https://github.com/sihyun-yu
+simonepri: https://github.com/simonepri
 Simple-Efficient: https://github.com/Simple-Efficient
 simpler-env: https://github.com/simpler-env
 simstudioai: https://github.com/simstudioai
@@ -1396,6 +1406,7 @@ VoltAgent: https://github.com/VoltAgent
 vsislab: https://github.com/vsislab
 vuejs: https://github.com/vuejs
 vxcontrol: https://github.com/vxcontrol
+walidboulanouar: https://github.com/walidboulanouar
 walkinglabs: https://github.com/walkinglabs
 Wan-Video: https://github.com/Wan-Video
 wanglin2: https://github.com/wanglin2
