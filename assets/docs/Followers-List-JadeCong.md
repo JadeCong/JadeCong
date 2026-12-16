@@ -11,6 +11,7 @@ ArefMq: https://github.com/ArefMq
 ariszxxu: https://github.com/ariszxxu
 arpitrajjj: https://github.com/arpitrajjj
 ash3spho3nix: https://github.com/ash3spho3nix
+assertmerge: https://github.com/assertmerge
 BEPb: https://github.com/BEPb
 BigM25: https://github.com/BigM25
 binj2901-commits: https://github.com/binj2901-commits
@@ -40,6 +41,7 @@ huanchain: https://github.com/huanchain
 humayrakhanomrime: https://github.com/humayrakhanomrime
 idimetrix: https://github.com/idimetrix
 IDouble: https://github.com/IDouble
+infinityabundance: https://github.com/infinityabundance
 ipqwery: https://github.com/ipqwery
 ishandutta2007: https://github.com/ishandutta2007
 itsKayWat: https://github.com/itsKayWat
@@ -88,7 +90,6 @@ rashidch: https://github.com/rashidch
 RemoteBrowser01: https://github.com/RemoteBrowser01
 ritakaneu: https://github.com/ritakaneu
 rodrigogalura: https://github.com/rodrigogalura
-S4IL21: https://github.com/S4IL21
 Samson05301are: https://github.com/Samson05301are
 sarahofai: https://github.com/sarahofai
 saravanansam2997: https://github.com/saravanansam2997
