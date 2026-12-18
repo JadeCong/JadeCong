@@ -535,6 +535,7 @@ hyparxis: https://github.com/hyparxis
 hyperai: https://github.com/hyperai
 hyperbrowserai: https://github.com/hyperbrowserai
 hypery11: https://github.com/hypery11
+hzxie: https://github.com/hzxie
 IamCreateAI: https://github.com/IamCreateAI
 ibab: https://github.com/ibab
 ibelick: https://github.com/ibelick
@@ -735,11 +736,13 @@ MarkFzp: https://github.com/MarkFzp
 marktext: https://github.com/marktext
 MARS-EAI: https://github.com/MARS-EAI
 massgravel: https://github.com/massgravel
+MasterYip: https://github.com/MasterYip
 matplotlib: https://github.com/matplotlib
 matrix-org: https://github.com/matrix-org
 mattermost: https://github.com/mattermost
 matthew-brett: https://github.com/matthew-brett
 mattpocock: https://github.com/mattpocock
+MaxSobolMark: https://github.com/MaxSobolMark
 maybe-finance: https://github.com/maybe-finance
 mediar-ai: https://github.com/mediar-ai
 mees: https://github.com/mees
@@ -1061,6 +1064,7 @@ RCHI-Lab: https://github.com/RCHI-Lab
 rdiankov: https://github.com/rdiankov
 ReactRobotics: https://github.com/ReactRobotics
 real-stanford: https://github.com/real-stanford
+real2worlds2real: https://github.com/real2worlds2real
 RealManRobot: https://github.com/RealManRobot
 realpython: https://github.com/realpython
 realsenseai: https://github.com/realsenseai
