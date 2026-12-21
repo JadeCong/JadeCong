@@ -36,6 +36,7 @@ Hengle: https://github.com/Hengle
 heyogeshcode: https://github.com/heyogeshcode
 hgh752362-max: https://github.com/hgh752362-max
 hmzgtl16: https://github.com/hmzgtl16
+honeydatax: https://github.com/honeydatax
 huanchain: https://github.com/huanchain
 humayrakhanomrime: https://github.com/humayrakhanomrime
 idimetrix: https://github.com/idimetrix
@@ -46,7 +47,6 @@ ishandutta2007: https://github.com/ishandutta2007
 itsKayWat: https://github.com/itsKayWat
 itsprs: https://github.com/itsprs
 ixqSCpxi: https://github.com/ixqSCpxi
-jacobsomer: https://github.com/jacobsomer
 jelspace: https://github.com/jelspace
 jessica66e: https://github.com/jessica66e
 jmenture45: https://github.com/jmenture45
