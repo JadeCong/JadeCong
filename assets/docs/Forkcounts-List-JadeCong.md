@@ -2,7 +2,7 @@ JadeCong/AvatarGame-Host[main]: https://github.com/JadeCong/AvatarGame-Host.git
   - 09510: https://github.com/09510
 JadeCong/AvatarGame-Unity[main]: https://github.com/JadeCong/AvatarGame-Unity.git
   - 09510: https://github.com/09510
-  - AboutUnity: https://github.com/AboutUnity
+  - AboutUnityAvatars: https://github.com/AboutUnityAvatars
   - another-blood: https://github.com/another-blood
   - chenxingshenSecond: https://github.com/chenxingshenSecond
   - hafewa: https://github.com/hafewa
