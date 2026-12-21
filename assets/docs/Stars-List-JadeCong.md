@@ -182,7 +182,7 @@ allenai/OLMo[main]: https://github.com/allenai/OLMo.git
 allenai/olmocr[main]: https://github.com/allenai/olmocr.git
 allenai/spoc-robot-training[main]: https://github.com/allenai/spoc-robot-training.git
 allenwong/30DaysofSwift[master]: https://github.com/allenwong/30DaysofSwift.git
-allinssl/allinssl[1.1.4]: https://github.com/allinssl/allinssl.git
+allinssl/allinssl[1.1.5]: https://github.com/allinssl/allinssl.git
 AlmondGod/act-bigym-aloha[main]: https://github.com/AlmondGod/act-bigym-aloha.git
 Alpha-VLLM/Lumina-mGPT[main]: https://github.com/Alpha-VLLM/Lumina-mGPT.git
 alphacep/vosk-api[master]: https://github.com/alphacep/vosk-api.git
@@ -546,7 +546,7 @@ bytedance/UI-TARS[main]: https://github.com/bytedance/UI-TARS.git
 bytedance/UI-TARS-desktop[main]: https://github.com/bytedance/UI-TARS-desktop.git
 bytedance/WildDoc[master]: https://github.com/bytedance/WildDoc.git
 bytedance/X-Dyna[main]: https://github.com/bytedance/X-Dyna.git
-cactus-compute/engine[main]: https://github.com/cactus-compute/engine.git
+cactus-compute/jacobi[main]: https://github.com/cactus-compute/jacobi.git
 caddyserver/caddy[master]: https://github.com/caddyserver/caddy.git
 caelan/pybullet-planning[master]: https://github.com/caelan/pybullet-planning.git
 cambrian-mllm/cambrian[main]: https://github.com/cambrian-mllm/cambrian.git
@@ -1659,7 +1659,7 @@ home-assistant/core[dev]: https://github.com/home-assistant/core.git
 hongsukchoi/VideoMimic[main]: https://github.com/hongsukchoi/VideoMimic.git
 hongtaoh/us-comm-phd[master]: https://github.com/hongtaoh/us-comm-phd.git
 honojs/hono[main]: https://github.com/honojs/hono.git
-Hopetree/izone[master]: https://github.com/Hopetree/izone.git
+Hopetree/izone[main]: https://github.com/Hopetree/izone.git
 hoppscotch/hoppscotch[main]: https://github.com/hoppscotch/hoppscotch.git
 HorizonRobotics/alf[pytorch]: https://github.com/HorizonRobotics/alf.git
 HorizonRobotics/EmbodiedGen[master]: https://github.com/HorizonRobotics/EmbodiedGen.git
@@ -3799,7 +3799,7 @@ shidenggui/easyquotation[master]: https://github.com/shidenggui/easyquotation.gi
 shidenggui/easytrader[rm]: https://github.com/shidenggui/easytrader.git
 shiftkey/desktop[linux]: https://github.com/shiftkey/desktop.git
 shihenw/convolutional-pose-machines-release[master]: https://github.com/shihenw/convolutional-pose-machines-release.git
-ShiqiYu/libfacedetection[master]: https://github.com/ShiqiYu/libfacedetection.git
+ShiqiYu/YuNet[master]: https://github.com/ShiqiYu/YuNet.git
 shiyi-zh0408/FlexiAct[main]: https://github.com/shiyi-zh0408/FlexiAct.git
 shiyu-coder/Kronos[master]: https://github.com/shiyu-coder/Kronos.git
 Shopify/shopify.github.com[main]: https://github.com/Shopify/shopify.github.com.git
@@ -4644,6 +4644,7 @@ yformer/EfficientTAM[main]: https://github.com/yformer/EfficientTAM.git
 YicongHong/Recurrent-VLN-BERT[main]: https://github.com/YicongHong/Recurrent-VLN-BERT.git
 yifan-hou/adaptive_compliance_policy[main]: https://github.com/yifan-hou/adaptive_compliance_policy.git
 yifan-hou/cr-dagger[main]: https://github.com/yifan-hou/cr-dagger.git
+yifan123/flow_grpo[main]: https://github.com/yifan123/flow_grpo.git
 yihao-meng/AniDoc_demo[main]: https://github.com/yihao-meng/AniDoc_demo.git
 yijiangh/ikfast_pybind[master]: https://github.com/yijiangh/ikfast_pybind.git
 yikaiw/Vidu4D[main]: https://github.com/yikaiw/Vidu4D.git
