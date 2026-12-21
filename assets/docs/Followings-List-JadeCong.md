@@ -23,6 +23,7 @@ adobe: https://github.com/adobe
 affaan-m: https://github.com/affaan-m
 ag-ui-protocol: https://github.com/ag-ui-protocol
 ag2ai: https://github.com/ag2ai
+agalwood: https://github.com/agalwood
 agent0ai: https://github.com/agent0ai
 agentrq: https://github.com/agentrq
 agentscope-ai: https://github.com/agentscope-ai
@@ -351,6 +352,7 @@ Ericcsr: https://github.com/Ericcsr
 erwincoumans: https://github.com/erwincoumans
 escontra: https://github.com/escontra
 espressif: https://github.com/espressif
+ESTUN-R-D: https://github.com/ESTUN-R-D
 EstunSWRD: https://github.com/EstunSWRD
 etched-ai: https://github.com/etched-ai
 eternity4719: https://github.com/eternity4719
@@ -1491,6 +1493,7 @@ yehonathanlitman: https://github.com/yehonathanlitman
 yerfor: https://github.com/yerfor
 yformer: https://github.com/yformer
 Yidadaa: https://github.com/Yidadaa
+yifan123: https://github.com/yifan123
 yikaiw: https://github.com/yikaiw
 yikart: https://github.com/yikart
 yiranran: https://github.com/yiranran
