@@ -577,8 +577,6 @@ cbfinn/rllab[master]: https://github.com/cbfinn/rllab.git
 cbh123/stickerbaker[main]: https://github.com/cbh123/stickerbaker.git
 cbsudux/awesome-human-pose-estimation[master]: https://github.com/cbsudux/awesome-human-pose-estimation.git
 cccedric/conrft[main]: https://github.com/cccedric/conrft.git
-ccch1mneyyy/dsh-Go[main]: https://github.com/ccch1mneyyy/dsh-Go.git
-ccch1mneyyy/dsh-TUI[main]: https://github.com/ccch1mneyyy/dsh-TUI.git
 ccyyycy/ycy[master]: https://github.com/ccyyycy/ycy.git
 cdevin/objectattention[master]: https://github.com/cdevin/objectattention.git
 cdjc/goto[master]: https://github.com/cdjc/goto.git
@@ -3077,7 +3075,7 @@ openai/universe[master]: https://github.com/openai/universe.git
 openai/whisper[main]: https://github.com/openai/whisper.git
 OpenAPITools/openapi-generator[master]: https://github.com/OpenAPITools/openapi-generator.git
 OpenBMB/ChatDev[main]: https://github.com/OpenBMB/ChatDev.git
-OpenBMB/MiniCPM-V[main]: https://github.com/OpenBMB/MiniCPM-V.git
+OpenBMB/MiniCPM-o[main]: https://github.com/OpenBMB/MiniCPM-o.git
 OpenBMB/ProAgent[main]: https://github.com/OpenBMB/ProAgent.git
 OpenBMB/XAgent[main]: https://github.com/OpenBMB/XAgent.git
 openbq-org/OpenBB[develop]: https://github.com/openbq-org/OpenBB.git
