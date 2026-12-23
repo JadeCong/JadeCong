@@ -55,7 +55,6 @@ JunJie-zhang-o: https://github.com/JunJie-zhang-o
 justicelee: https://github.com/justicelee
 Kalidshere: https://github.com/Kalidshere
 Knighthood2001: https://github.com/Knighthood2001
-kpopdev: https://github.com/kpopdev
 Kwynto: https://github.com/Kwynto
 Liangdacai: https://github.com/Liangdacai
 LiTaobate: https://github.com/LiTaobate
