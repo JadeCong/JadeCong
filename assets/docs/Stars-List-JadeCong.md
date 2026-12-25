@@ -577,6 +577,8 @@ cbfinn/rllab[master]: https://github.com/cbfinn/rllab.git
 cbh123/stickerbaker[main]: https://github.com/cbh123/stickerbaker.git
 cbsudux/awesome-human-pose-estimation[master]: https://github.com/cbsudux/awesome-human-pose-estimation.git
 cccedric/conrft[main]: https://github.com/cccedric/conrft.git
+ccch1mneyyy/dsh-Go[main]: https://github.com/ccch1mneyyy/dsh-Go.git
+ccch1mneyyy/dsh-TUI[main]: https://github.com/ccch1mneyyy/dsh-TUI.git
 ccyyycy/ycy[master]: https://github.com/ccyyycy/ycy.git
 cdevin/objectattention[master]: https://github.com/cdevin/objectattention.git
 cdjc/goto[master]: https://github.com/cdjc/goto.git
