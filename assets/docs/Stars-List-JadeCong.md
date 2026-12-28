@@ -396,6 +396,7 @@ ayangweb/BongoCat[master]: https://github.com/ayangweb/BongoCat.git
 ayghri/i-have-adhd[main]: https://github.com/ayghri/i-have-adhd.git
 aymericdamien/TensorFlow-Examples[master]: https://github.com/aymericdamien/TensorFlow-Examples.git
 ayushpai/AI-Math-Notes[main]: https://github.com/ayushpai/AI-Math-Notes.git
+azakhary/humanoit[main]: https://github.com/azakhary/humanoit.git
 azl397985856/leetcode[master]: https://github.com/azl397985856/leetcode.git
 BAAI-Agents/Cradle[main]: https://github.com/BAAI-Agents/Cradle.git
 BAAI-Humanoid/MOSAIC[main]: https://github.com/BAAI-Humanoid/MOSAIC.git
@@ -570,6 +571,7 @@ cassiePython/CLIPNeRF[main]: https://github.com/cassiePython/CLIPNeRF.git
 catachiii/crl-humanoid-ros[main]: https://github.com/catachiii/crl-humanoid-ros.git
 catachiii/rambo[main]: https://github.com/catachiii/rambo.git
 catalyst-team/catalyst[master]: https://github.com/catalyst-team/catalyst.git
+cayden970207/nb3-pixel-craft[main]: https://github.com/cayden970207/nb3-pixel-craft.git
 cbfinn/gps[master]: https://github.com/cbfinn/gps.git
 cbfinn/maml[master]: https://github.com/cbfinn/maml.git
 cbfinn/maml_rl[master]: https://github.com/cbfinn/maml_rl.git
@@ -807,6 +809,7 @@ deanxv/genspark2api[main]: https://github.com/deanxv/genspark2api.git
 debadeepta/vnla[master]: https://github.com/debadeepta/vnla.git
 deep-diver/paper-reviewer[main]: https://github.com/deep-diver/paper-reviewer.git
 deepchem/deepchem[master]: https://github.com/deepchem/deepchem.git
+DeepCybo-PhysAI/360-JEPA[main]: https://github.com/DeepCybo-PhysAI/360-JEPA.git
 deepdrive/deepdrive-sim[master]: https://github.com/deepdrive/deepdrive-sim.git
 deependersingla/deep_trader[master]: https://github.com/deependersingla/deep_trader.git
 deepfakes/faceswap[master]: https://github.com/deepfakes/faceswap.git
@@ -910,6 +913,7 @@ dorianborian/sesame-robot[main]: https://github.com/dorianborian/sesame-robot.gi
 dornik/doughnet[main]: https://github.com/dornik/doughnet.git
 Doubiiu/ToonCrafter[main]: https://github.com/Doubiiu/ToonCrafter.git
 doubleZ-dev/TASK-TARS-Embodied-Robotics[main]: https://github.com/doubleZ-dev/TASK-TARS-Embodied-Robotics.git
+dougallj/applegpu[main]: https://github.com/dougallj/applegpu.git
 dougsm/ggcnn[master]: https://github.com/dougsm/ggcnn.git
 dougsm/ggcnn_kinova_grasping[master]: https://github.com/dougsm/ggcnn_kinova_grasping.git
 dougsm/mvp_grasp[master]: https://github.com/dougsm/mvp_grasp.git
@@ -1043,6 +1047,7 @@ eseckel/ai-for-grant-writing[main]: https://github.com/eseckel/ai-for-grant-writ
 espressif/arduino-esp32[master]: https://github.com/espressif/arduino-esp32.git
 espressif/esp-box[master]: https://github.com/espressif/esp-box.git
 espressif/esp-claw[master]: https://github.com/espressif/esp-claw.git
+espressif/esp-emulator[main]: https://github.com/espressif/esp-emulator.git
 espressif/esp-idf[master]: https://github.com/espressif/esp-idf.git
 espressif/esp-iot-solution[master]: https://github.com/espressif/esp-iot-solution.git
 espressif/esp-linux-bsp[integration/v1.0-esp32s31]: https://github.com/espressif/esp-linux-bsp.git
@@ -1349,6 +1354,7 @@ geliuhao/CVPR2016_HandPoseEstimation[master]: https://github.com/geliuhao/CVPR20
 gemlab-vt/motionshop[main]: https://github.com/gemlab-vt/motionshop.git
 gen-robot/RL4VLA[main]: https://github.com/gen-robot/RL4VLA.git
 Gen-Verse/ReasonFlux[main]: https://github.com/Gen-Verse/ReasonFlux.git
+General-Instinct/InstinctFlash[main]: https://github.com/General-Instinct/InstinctFlash.git
 generalroboticslab/DukeHumanoidv1[main]: https://github.com/generalroboticslab/DukeHumanoidv1.git
 generalroboticslab/TSIL[main]: https://github.com/generalroboticslab/TSIL.git
 generatebio/chroma[main]: https://github.com/generatebio/chroma.git
@@ -1601,6 +1607,7 @@ henryhcliu/robodex_vlm[main]: https://github.com/henryhcliu/robodex_vlm.git
 HenryQW/Awesome-TTRSS[main]: https://github.com/HenryQW/Awesome-TTRSS.git
 herdrdev/herdr[master]: https://github.com/herdrdev/herdr.git
 hermanjakobsen/robotic-ultrasound-imaging[master]: https://github.com/hermanjakobsen/robotic-ultrasound-imaging.git
+HeroesLament/newmodem[main]: https://github.com/HeroesLament/newmodem.git
 herrbischoff/awesome-macos-command-line[main]: https://github.com/herrbischoff/awesome-macos-command-line.git
 HerXayah/road-to-yuzu-without-switch[slave]: https://github.com/HerXayah/road-to-yuzu-without-switch.git
 hesamsheikh/awesome-openclaw-usecases[main]: https://github.com/hesamsheikh/awesome-openclaw-usecases.git
@@ -1997,6 +2004,7 @@ johnchoi313/Halley-Ambassador-Robot-001[master]: https://github.com/johnchoi313/
 Johnserf-Seed/f2[v0.0.1.8-pw3]: https://github.com/Johnserf-Seed/f2.git
 JohnsonJiang1996/Awesome-VLA4AD[main]: https://github.com/JohnsonJiang1996/Awesome-VLA4AD.git
 JohnYao93/flash-aloha[main]: https://github.com/JohnYao93/flash-aloha.git
+jonathanmuller/NoModem[main]: https://github.com/jonathanmuller/NoModem.git
 jonschlinkert/remarkable[master]: https://github.com/jonschlinkert/remarkable.git
 jonyzhang2023/awesome-embodied-vla-va-vln[main]: https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln.git
 jonyzhang2023/awesome-humanoid-learning[main]: https://github.com/jonyzhang2023/awesome-humanoid-learning.git
@@ -2244,6 +2252,7 @@ letta-ai/letta[main]: https://github.com/letta-ai/letta.git
 levihsu/OOTDiffusion[main]: https://github.com/levihsu/OOTDiffusion.git
 lewagon/dotfiles[master]: https://github.com/lewagon/dotfiles.git
 lewislulu/html-ppt-skill[main]: https://github.com/lewislulu/html-ppt-skill.git
+LewisOrton/tailremote[main]: https://github.com/LewisOrton/tailremote.git
 lgsvl/simulator[master]: https://github.com/lgsvl/simulator.git
 LHRLAB/HyperGraphRAG[main]: https://github.com/LHRLAB/HyperGraphRAG.git
 liam-hq/liam[main]: https://github.com/liam-hq/liam.git
@@ -2397,6 +2406,7 @@ Ly0n/awesome-robotic-tooling[main]: https://github.com/Ly0n/awesome-robotic-tool
 lydiahallie/javascript-questions[master]: https://github.com/lydiahallie/javascript-questions.git
 LYFCLOUDFAN/mask-world-model[main]: https://github.com/LYFCLOUDFAN/mask-world-model.git
 Lyken17/pytorch-OpCounter[master]: https://github.com/Lyken17/pytorch-OpCounter.git
+lymvista/DeskDive[main]: https://github.com/lymvista/DeskDive.git
 LynnHo/CycleGAN-Tensorflow-2[master]: https://github.com/LynnHo/CycleGAN-Tensorflow-2.git
 lyswhut/lx-music-desktop[master]: https://github.com/lyswhut/lx-music-desktop.git
 lyswhut/lx-music-mobile[master]: https://github.com/lyswhut/lx-music-mobile.git
@@ -2802,6 +2812,7 @@ newton-physics/newton-assets[main]: https://github.com/newton-physics/newton-ass
 nextcloud/server[master]: https://github.com/nextcloud/server.git
 nexu-io/open-design[main]: https://github.com/nexu-io/open-design.git
 nexu-io/openmotion[main]: https://github.com/nexu-io/openmotion.git
+nexu-io/opentv[main]: https://github.com/nexu-io/opentv.git
 ngxson/smolvlm-realtime-webcam[main]: https://github.com/ngxson/smolvlm-realtime-webcam.git
 nhn/tui.calendar[main]: https://github.com/nhn/tui.calendar.git
 nhn/tui.editor[master]: https://github.com/nhn/tui.editor.git
@@ -2812,6 +2823,7 @@ nianticlabs/monodepth2[master]: https://github.com/nianticlabs/monodepth2.git
 nianticlabs/mvsanywhere[main]: https://github.com/nianticlabs/mvsanywhere.git
 nianticlabs/spz[main]: https://github.com/nianticlabs/spz.git
 nicedreamzapp/claude-code-local[main]: https://github.com/nicedreamzapp/claude-code-local.git
+nicespoon/retro-adsb-radar[main]: https://github.com/nicespoon/retro-adsb-radar.git
 Nick088Official/SuperPrompt-v1[main]: https://github.com/Nick088Official/SuperPrompt-v1.git
 NickEngmann/nickengmann.github.io[master]: https://github.com/NickEngmann/nickengmann.github.io.git
 nickioan/robot2robot[solo_master]: https://github.com/nickioan/robot2robot.git
@@ -2927,6 +2939,7 @@ NVIDIA/IsaacCapture[main]: https://github.com/NVIDIA/IsaacCapture.git
 NVIDIA/MDL-SDK[master]: https://github.com/NVIDIA/MDL-SDK.git
 NVIDIA/Megatron-LM[main]: https://github.com/NVIDIA/Megatron-LM.git
 NVIDIA/NeMo-Framework-Launcher[main]: https://github.com/NVIDIA/NeMo-Framework-Launcher.git
+NVIDIA/NOCA[main]: https://github.com/NVIDIA/NOCA.git
 NVIDIA/nvidia-docker[main]: https://github.com/NVIDIA/nvidia-docker.git
 NVIDIA/pix2pixHD[master]: https://github.com/NVIDIA/pix2pixHD.git
 NVIDIA/soma-retargeter[main]: https://github.com/NVIDIA/soma-retargeter.git
@@ -2964,6 +2977,7 @@ NVlabs/HOVER[main]: https://github.com/NVlabs/HOVER.git
 NVlabs/LongLive[main]: https://github.com/NVlabs/LongLive.git
 NVlabs/mimicgen[main]: https://github.com/NVlabs/mimicgen.git
 NVlabs/MobilityGen[main]: https://github.com/NVlabs/MobilityGen.git
+NVlabs/nanolize[main]: https://github.com/NVlabs/nanolize.git
 NVlabs/neuralangelo[main]: https://github.com/NVlabs/neuralangelo.git
 NVlabs/ProtoMotions[main]: https://github.com/NVlabs/ProtoMotions.git
 NVlabs/RoboLab[main]: https://github.com/NVlabs/RoboLab.git
@@ -2998,6 +3012,7 @@ OctoMap/octomap[devel]: https://github.com/OctoMap/octomap.git
 OctoMap/octomap_mapping[ros2]: https://github.com/OctoMap/octomap_mapping.git
 octotools/octotools[main]: https://github.com/octotools/octotools.git
 odysseus-dev/odysseus[dev]: https://github.com/odysseus-dev/odysseus.git
+OffGridPete/Fieldwatch[main]: https://github.com/OffGridPete/Fieldwatch.git
 ohmyzsh/ohmyzsh[master]: https://github.com/ohmyzsh/ohmyzsh.git
 ok-robot/ok-robot[main]: https://github.com/ok-robot/ok-robot.git
 okalachev/flix[master]: https://github.com/okalachev/flix.git
@@ -3152,6 +3167,7 @@ openvla/openvla[main]: https://github.com/openvla/openvla.git
 OpenWAM-Official/OpenWAM[main]: https://github.com/OpenWAM-Official/OpenWAM.git
 OpenWhispr/openwhispr[main]: https://github.com/OpenWhispr/openwhispr.git
 openworm/OpenWorm[master]: https://github.com/openworm/OpenWorm.git
+openwrt/openwrt[main]: https://github.com/openwrt/openwrt.git
 openwsn-berkeley/coap[develop]: https://github.com/openwsn-berkeley/coap.git
 openxla/xla[main]: https://github.com/openxla/xla.git
 oracle-samples/oracle-db-examples[main]: https://github.com/oracle-samples/oracle-db-examples.git
@@ -3254,7 +3270,7 @@ phillipi/pix2pix[master]: https://github.com/phillipi/pix2pix.git
 phj128/CoDA[main]: https://github.com/phj128/CoDA.git
 Phlow/feeling-responsive[gh-pages]: https://github.com/Phlow/feeling-responsive.git
 phocean/TopIcons-plus[master]: https://github.com/phocean/TopIcons-plus.git
-phodal/auto-dev[master]: https://github.com/phodal/auto-dev.git
+phodal/auto-dev[autodev4]: https://github.com/phodal/auto-dev.git
 phodal/github[gh-pages]: https://github.com/phodal/github.git
 phone-harness/phone-harness[main]: https://github.com/phone-harness/phone-harness.git
 PhyAgentOS/PhyAgentOS-core[main]: https://github.com/PhyAgentOS/PhyAgentOS-core.git
@@ -3377,6 +3393,7 @@ px-DataCollection/px_omnisharing_dataprocess_kit[main]: https://github.com/px-Da
 PX4/PX4-Autopilot[main]: https://github.com/PX4/PX4-Autopilot.git
 pybind/pybind11[master]: https://github.com/pybind/pybind11.git
 pybind/pybind11-stubgen[main]: https://github.com/pybind/pybind11-stubgen.git
+PycKamil/skyfall[main]: https://github.com/PycKamil/skyfall.git
 pyg-team/pytorch_geometric[master]: https://github.com/pyg-team/pytorch_geometric.git
 pygame/pygame[main]: https://github.com/pygame/pygame.git
 pyhys/minimalmodbus[master]: https://github.com/pyhys/minimalmodbus.git
@@ -3437,6 +3454,7 @@ raj111samant/Model-based-control-of-4-DOF-Barrett-Wam[master]: https://github.co
 ramdrop/edgevl[main]: https://github.com/ramdrop/edgevl.git
 raminmh/liquid_time_constant_networks[master]: https://github.com/raminmh/liquid_time_constant_networks.git
 RangiLyu/nanodet[main]: https://github.com/RangiLyu/nanodet.git
+Raphire/Win11Debloat[master]: https://github.com/Raphire/Win11Debloat.git
 rasbt/LLMs-from-scratch[main]: https://github.com/rasbt/LLMs-from-scratch.git
 rashadphz/farfalle[main]: https://github.com/rashadphz/farfalle.git
 raulmur/ORB_SLAM[master]: https://github.com/raulmur/ORB_SLAM.git
@@ -3565,6 +3583,7 @@ RoboMME/robomme_benchmark[main]: https://github.com/RoboMME/robomme_benchmark.gi
 RoboMME/robomme_policy_learning[main]: https://github.com/RoboMME/robomme_policy_learning.git
 roboninecom/STS32XX-Firmware[main]: https://github.com/roboninecom/STS32XX-Firmware.git
 RoboOpus/ACG-WAM[main]: https://github.com/RoboOpus/ACG-WAM.git
+Roboparty/INTACT-Zero[main]: https://github.com/Roboparty/INTACT-Zero.git
 Roboparty/PartyMimic[main]: https://github.com/Roboparty/PartyMimic.git
 Roboparty/Party_OS[main]: https://github.com/Roboparty/Party_OS.git
 Roboparty/RoboHome[main]: https://github.com/Roboparty/RoboHome.git
@@ -3688,6 +3707,7 @@ ryhara/hand_visibility_detector[main]: https://github.com/ryhara/hand_visibility
 ryoid/web-removebg[main]: https://github.com/ryoid/web-removebg.git
 RyosukeHori/GRIP[main]: https://github.com/RyosukeHori/GRIP.git
 RyosukeHori/PRISM[main]: https://github.com/RyosukeHori/PRISM.git
+saadkamal/opensky[main]: https://github.com/saadkamal/opensky.git
 sacmehta/delight[master]: https://github.com/sacmehta/delight.git
 Sage-PhysicalAI/AdaMimic[main]: https://github.com/Sage-PhysicalAI/AdaMimic.git
 Sage-PhysicalAI/Aether[main]: https://github.com/Sage-PhysicalAI/Aether.git
@@ -3844,6 +3864,7 @@ sindresorhus/awesome[main]: https://github.com/sindresorhus/awesome.git
 sindresorhus/awesome-chatgpt[main]: https://github.com/sindresorhus/awesome-chatgpt.git
 sindresorhus/awesome-nodejs[main]: https://github.com/sindresorhus/awesome-nodejs.git
 sipeed/picoclaw[main]: https://github.com/sipeed/picoclaw.git
+SirilLM/siri-llm[main]: https://github.com/SirilLM/siri-llm.git
 SizheAn/PanoHead[main]: https://github.com/SizheAn/PanoHead.git
 sjauhri/simsure[main]: https://github.com/sjauhri/simsure.git
 SJTU-ViSYS/Ground-Fusion[main]: https://github.com/SJTU-ViSYS/Ground-Fusion.git
@@ -3867,7 +3888,7 @@ snoack/python-goto[master]: https://github.com/snoack/python-goto.git
 Snouzy/workout-cool[main]: https://github.com/Snouzy/workout-cool.git
 snuvclab/dwm[main]: https://github.com/snuvclab/dwm.git
 snuvclab/HRDexDB[main]: https://github.com/snuvclab/HRDexDB.git
-snuvclab/perse[main]: https://github.com/snuvclab/perse.git
+snuvclab/PERSE[main]: https://github.com/snuvclab/PERSE.git
 SocialAI-tianji/Tianji[main]: https://github.com/SocialAI-tianji/Tianji.git
 soedinglab/MMseqs2[master]: https://github.com/soedinglab/MMseqs2.git
 sofa-framework/sofa[master]: https://github.com/sofa-framework/sofa.git
@@ -4130,6 +4151,7 @@ TheRobotStudio/HOPEJr[main]: https://github.com/TheRobotStudio/HOPEJr.git
 TheRobotStudio/SO-ARM100[main]: https://github.com/TheRobotStudio/SO-ARM100.git
 TheRobotStudio/V1.0-Dexhand[main]: https://github.com/TheRobotStudio/V1.0-Dexhand.git
 Thinklab-SJTU/Awesome-LLM4AD[main]: https://github.com/Thinklab-SJTU/Awesome-LLM4AD.git
+thisnick/agent-wechat[main]: https://github.com/thisnick/agent-wechat.git
 thkkk/manibox[main]: https://github.com/thkkk/manibox.git
 thoughtbot/dotfiles[main]: https://github.com/thoughtbot/dotfiles.git
 thu-coai/SafetyBench[main]: https://github.com/thu-coai/SafetyBench.git
@@ -4445,6 +4467,7 @@ wanglin2/mind-map[main]: https://github.com/wanglin2/mind-map.git
 WangRongsheng/awesome-LLM-resources[main]: https://github.com/WangRongsheng/awesome-LLM-resources.git
 wangshusen/DRL[master]: https://github.com/wangshusen/DRL.git
 WangXinluan/ChatGPT-Academic[master]: https://github.com/WangXinluan/ChatGPT-Academic.git
+wangyenjen/MimicNow[main]: https://github.com/wangyenjen/MimicNow.git
 wangzhe3224/awesome-systematic-trading[master]: https://github.com/wangzhe3224/awesome-systematic-trading.git
 wangzheallen/awesome-human-pose-estimation[master]: https://github.com/wangzheallen/awesome-human-pose-estimation.git
 wangzhiyaoo/SVFR[main]: https://github.com/wangzhiyaoo/SVFR.git
@@ -4462,6 +4485,7 @@ wb14123/seq2seq-couplet[master]: https://github.com/wb14123/seq2seq-couplet.git
 wcandillon/react-native-webgpu[main]: https://github.com/wcandillon/react-native-webgpu.git
 WCHSoftGroup/ch343ser_linux[main]: https://github.com/WCHSoftGroup/ch343ser_linux.git
 weaviate/Verba[main]: https://github.com/weaviate/Verba.git
+web-casa/divemakeup[main]: https://github.com/web-casa/divemakeup.git
 web-infra-dev/midscene[main]: https://github.com/web-infra-dev/midscene.git
 webclipper/web-clipper[master]: https://github.com/webclipper/web-clipper.git
 webfansplz/vite-plugin-vue-mcp[main]: https://github.com/webfansplz/vite-plugin-vue-mcp.git
@@ -4492,6 +4516,7 @@ wgsxm/PartCrafter[main]: https://github.com/wgsxm/PartCrafter.git
 wh200720041/intensity_slam[master]: https://github.com/wh200720041/intensity_slam.git
 whai362/PVT[v2]: https://github.com/whai362/PVT.git
 wheelos/apollo-lite[main]: https://github.com/wheelos/apollo-lite.git
+whstudio123/ChipCell[main]: https://github.com/whstudio123/ChipCell.git
 WHU-USI3DV/VistaDream[main]: https://github.com/WHU-USI3DV/VistaDream.git
 wileewang/TransPixeler[main]: https://github.com/wileewang/TransPixeler.git
 williamleif/GraphSAGE[master]: https://github.com/williamleif/GraphSAGE.git
@@ -4608,6 +4633,7 @@ XX-net/XX-Net[master]: https://github.com/XX-net/XX-Net.git
 XxHuberrr/Mineradio-paused[main]: https://github.com/XxHuberrr/Mineradio-paused.git
 xxm19/hommi[main]: https://github.com/xxm19/hommi.git
 xy02-05/ScoreHypo[main]: https://github.com/xy02-05/ScoreHypo.git
+xzx34/PaperDraw[main]: https://github.com/xzx34/PaperDraw.git
 yahoo/CaffeOnSpark[master]: https://github.com/yahoo/CaffeOnSpark.git
 Yam-cn/pyalgotrade-cn[master]: https://github.com/Yam-cn/pyalgotrade-cn.git
 yan5xu/ququ[main]: https://github.com/yan5xu/ququ.git
