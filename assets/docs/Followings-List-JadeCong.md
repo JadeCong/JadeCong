@@ -120,6 +120,7 @@ AUTOMATIC1111: https://github.com/AUTOMATIC1111
 avelino: https://github.com/avelino
 Awesome-HarmonyOS: https://github.com/Awesome-HarmonyOS
 awesome-selfhosted: https://github.com/awesome-selfhosted
+azakhary: https://github.com/azakhary
 azure-rtos: https://github.com/azure-rtos
 BAAI-Agents: https://github.com/BAAI-Agents
 BAAI-Humanoid: https://github.com/BAAI-Humanoid
@@ -280,6 +281,7 @@ ddbourgin: https://github.com/ddbourgin
 DeeLMind: https://github.com/DeeLMind
 deep-diver: https://github.com/deep-diver
 deepchem: https://github.com/deepchem
+DeepCybo-PhysAI: https://github.com/DeepCybo-PhysAI
 deeplearning-ai-research: https://github.com/deeplearning-ai-research
 deepseek-ai: https://github.com/deepseek-ai
 deepset-ai: https://github.com/deepset-ai
@@ -313,6 +315,7 @@ doocs: https://github.com/doocs
 DopplerHQ: https://github.com/DopplerHQ
 dorianborian: https://github.com/dorianborian
 doubleZ-dev: https://github.com/doubleZ-dev
+dougallj: https://github.com/dougallj
 dougsm: https://github.com/dougsm
 doxygen: https://github.com/doxygen
 DrJimFan: https://github.com/DrJimFan
@@ -424,6 +427,7 @@ GalaxyGeneralRobotics: https://github.com/GalaxyGeneralRobotics
 gaoyuankidult: https://github.com/gaoyuankidult
 Gar-b-age: https://github.com/Gar-b-age
 garrytan: https://github.com/garrytan
+garychowcmu: https://github.com/garychowcmu
 GaTech-RL2: https://github.com/GaTech-RL2
 gautamkrishnar: https://github.com/gautamkrishnar
 gazebosim: https://github.com/gazebosim
@@ -431,6 +435,7 @@ geekan: https://github.com/geekan
 geekxh: https://github.com/geekxh
 gen-robot: https://github.com/gen-robot
 Gen-Verse: https://github.com/Gen-Verse
+General-Instinct: https://github.com/General-Instinct
 generalroboticslab: https://github.com/generalroboticslab
 Genesis-Embodied-AI: https://github.com/Genesis-Embodied-AI
 GenRobo: https://github.com/GenRobo
@@ -667,6 +672,7 @@ lencx: https://github.com/lencx
 leoxiaobin: https://github.com/leoxiaobin
 leptonai: https://github.com/leptonai
 letta-ai: https://github.com/letta-ai
+LewisOrton: https://github.com/LewisOrton
 Liangdacai: https://github.com/Liangdacai
 liangpan99: https://github.com/liangpan99
 libing403: https://github.com/libing403
@@ -710,6 +716,7 @@ Lum1104: https://github.com/Lum1104
 lumalabs: https://github.com/lumalabs
 luong-komorebi: https://github.com/luong-komorebi
 lutris: https://github.com/lutris
+lymvista: https://github.com/lymvista
 lyswhut: https://github.com/lyswhut
 lzyang2000: https://github.com/lzyang2000
 m5stack: https://github.com/m5stack
@@ -950,6 +957,7 @@ OpenVPN: https://github.com/OpenVPN
 OpenWAM-Official: https://github.com/OpenWAM-Official
 OpenWhispr: https://github.com/OpenWhispr
 openworm: https://github.com/openworm
+openwrt: https://github.com/openwrt
 openxla: https://github.com/openxla
 oracle: https://github.com/oracle
 oracle-samples: https://github.com/oracle-samples
@@ -1039,6 +1047,7 @@ punkpeye: https://github.com/punkpeye
 putyy: https://github.com/putyy
 px-DataCollection: https://github.com/px-DataCollection
 pybind: https://github.com/pybind
+PycKamil: https://github.com/PycKamil
 pygame: https://github.com/pygame
 pymodbus-dev: https://github.com/pymodbus-dev
 pyserial: https://github.com/pyserial
@@ -1060,6 +1069,7 @@ rai-opensource: https://github.com/rai-opensource
 rail-berkeley: https://github.com/rail-berkeley
 RaindragonD: https://github.com/RaindragonD
 raminmh: https://github.com/raminmh
+Raphire: https://github.com/Raphire
 rasbt: https://github.com/rasbt
 raymin0223: https://github.com/raymin0223
 RCHI-Lab: https://github.com/RCHI-Lab
@@ -1144,6 +1154,7 @@ rustdesk: https://github.com/rustdesk
 ruvnet: https://github.com/ruvnet
 RVMI: https://github.com/RVMI
 ry: https://github.com/ry
+saadkamal: https://github.com/saadkamal
 safishamsi: https://github.com/safishamsi
 Sage-PhysicalAI: https://github.com/Sage-PhysicalAI
 sair-lab: https://github.com/sair-lab
@@ -1286,6 +1297,7 @@ thedotmack: https://github.com/thedotmack
 TheKingOfDuck: https://github.com/TheKingOfDuck
 TheRobotStudio: https://github.com/TheRobotStudio
 ThingPulse: https://github.com/ThingPulse
+thisnick: https://github.com/thisnick
 thkkk: https://github.com/thkkk
 thu-coai: https://github.com/thu-coai
 THU-MAIC: https://github.com/THU-MAIC
@@ -1419,6 +1431,7 @@ wanglin2: https://github.com/wanglin2
 WangRongsheng: https://github.com/WangRongsheng
 wangruohui: https://github.com/wangruohui
 wangshusen: https://github.com/wangshusen
+wangyenjen: https://github.com/wangyenjen
 wangzhe3224: https://github.com/wangzhe3224
 warpdotdev: https://github.com/warpdotdev
 wasp-lang: https://github.com/wasp-lang
@@ -1427,6 +1440,7 @@ wavetermdev: https://github.com/wavetermdev
 waylau: https://github.com/waylau
 wazuh: https://github.com/wazuh
 WCHSoftGroup: https://github.com/WCHSoftGroup
+web-casa: https://github.com/web-casa
 webfansplz: https://github.com/webfansplz
 webmachinelearning: https://github.com/webmachinelearning
 webpro: https://github.com/webpro
@@ -1482,6 +1496,7 @@ XueFuzhao: https://github.com/XueFuzhao
 xuhao1: https://github.com/xuhao1
 xupei0610: https://github.com/xupei0610
 xwmx: https://github.com/xwmx
+xzx34: https://github.com/xzx34
 YALDAKHOSHPEY: https://github.com/YALDAKHOSHPEY
 YaleUniversity: https://github.com/YaleUniversity
 yang-zj1026: https://github.com/yang-zj1026
