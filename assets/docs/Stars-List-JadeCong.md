@@ -182,7 +182,7 @@ allenai/OLMo[main]: https://github.com/allenai/OLMo.git
 allenai/olmocr[main]: https://github.com/allenai/olmocr.git
 allenai/spoc-robot-training[main]: https://github.com/allenai/spoc-robot-training.git
 allenwong/30DaysofSwift[master]: https://github.com/allenwong/30DaysofSwift.git
-allinssl/allinssl[1.1.5]: https://github.com/allinssl/allinssl.git
+allinssl/allinssl[1.1.6]: https://github.com/allinssl/allinssl.git
 AlmondGod/act-bigym-aloha[main]: https://github.com/AlmondGod/act-bigym-aloha.git
 Alpha-VLLM/Lumina-mGPT[main]: https://github.com/Alpha-VLLM/Lumina-mGPT.git
 alphacep/vosk-api[master]: https://github.com/alphacep/vosk-api.git
@@ -681,6 +681,7 @@ composio-community/awesome-codex-skills[master]: https://github.com/composio-com
 ComposioHQ/awesome-claude-skills[master]: https://github.com/ComposioHQ/awesome-claude-skills.git
 computerhistory/AlexNet-Source-Code[main]: https://github.com/computerhistory/AlexNet-Source-Code.git
 CompVis/stable-diffusion[main]: https://github.com/CompVis/stable-diffusion.git
+constantterm/gln[main]: https://github.com/constantterm/gln.git
 context-labs/aella-data-explorer[main]: https://github.com/context-labs/aella-data-explorer.git
 Continuum-AI-Corp/OrcaRouter-Lite[main]: https://github.com/Continuum-AI-Corp/OrcaRouter-Lite.git
 ControlVLA/ControlVLA[main]: https://github.com/ControlVLA/ControlVLA.git
@@ -807,6 +808,7 @@ ddbourgin/numpy-ml[master]: https://github.com/ddbourgin/numpy-ml.git
 deanxv/coze-discord-proxy[main]: https://github.com/deanxv/coze-discord-proxy.git
 deanxv/genspark2api[main]: https://github.com/deanxv/genspark2api.git
 debadeepta/vnla[master]: https://github.com/debadeepta/vnla.git
+debpalash/VoiceStudio[main]: https://github.com/debpalash/VoiceStudio.git
 deep-diver/paper-reviewer[main]: https://github.com/deep-diver/paper-reviewer.git
 deepchem/deepchem[master]: https://github.com/deepchem/deepchem.git
 DeepCybo-PhysAI/360-JEPA[main]: https://github.com/DeepCybo-PhysAI/360-JEPA.git
@@ -1523,6 +1525,7 @@ guanguans/music-dl[master]: https://github.com/guanguans/music-dl.git
 GuanxingLu/vlarl[main]: https://github.com/GuanxingLu/vlarl.git
 guilk/KAT[main]: https://github.com/guilk/KAT.git
 guillaume-chevalier/LSTM-Human-Activity-Recognition[master]: https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition.git
+guillaumemeyer/watermarks-remover[main]: https://github.com/guillaumemeyer/watermarks-remover.git
 gulvarol/bodynet[master]: https://github.com/gulvarol/bodynet.git
 Guobin-Zhu/MARL-LLM[master]: https://github.com/Guobin-Zhu/MARL-LLM.git
 GuyTevet/CLoSD[main]: https://github.com/GuyTevet/CLoSD.git
@@ -1727,6 +1730,7 @@ huggingface/transformers[main]: https://github.com/huggingface/transformers.git
 huggingface/transformers-bloom-inference[main]: https://github.com/huggingface/transformers-bloom-inference.git
 huggingface/transformers.js[main]: https://github.com/huggingface/transformers.js.git
 huggingface/trl[main]: https://github.com/huggingface/trl.git
+hugohe3/ppt-master[main]: https://github.com/hugohe3/ppt-master.git
 Huibq/keep-alive[master]: https://github.com/Huibq/keep-alive.git
 hujiecpp/PE3R[main]: https://github.com/hujiecpp/PE3R.git
 hukz18/Robot-Trains-Robot[main]: https://github.com/hukz18/Robot-Trains-Robot.git
@@ -2618,6 +2622,9 @@ mikel-brostrom/boxmot[master]: https://github.com/mikel-brostrom/boxmot.git
 mila-iqia/babyai[master]: https://github.com/mila-iqia/babyai.git
 milanvarady/Applite[main]: https://github.com/milanvarady/Applite.git
 mimic-video/mimic-video[main]: https://github.com/mimic-video/mimic-video.git
+mimicduo/MimicDuo[main]: https://github.com/mimicduo/MimicDuo.git
+mimicduo/MimicDuo-Metal[main]: https://github.com/mimicduo/MimicDuo-Metal.git
+mimicduo/MimicDuo-ROCm[main]: https://github.com/mimicduo/MimicDuo-ROCm.git
 MindDock/motion-tracker[main]: https://github.com/MindDock/motion-tracker.git
 mindsdb/mindshub[main]: https://github.com/mindsdb/mindshub.git
 MineDojo/Voyager[main]: https://github.com/MineDojo/Voyager.git
@@ -2810,6 +2817,7 @@ newsnext/newsnow[main]: https://github.com/newsnext/newsnow.git
 newton-physics/newton[main]: https://github.com/newton-physics/newton.git
 newton-physics/newton-assets[main]: https://github.com/newton-physics/newton-assets.git
 nextcloud/server[master]: https://github.com/nextcloud/server.git
+nextlevelbuilder/ui-ux-pro-max-skill[main]: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
 nexu-io/open-design[main]: https://github.com/nexu-io/open-design.git
 nexu-io/openmotion[main]: https://github.com/nexu-io/openmotion.git
 nexu-io/opentv[main]: https://github.com/nexu-io/opentv.git
@@ -2838,7 +2846,7 @@ nikhilbarhate99/PPO-PyTorch[master]: https://github.com/nikhilbarhate99/PPO-PyTo
 nikrich/unreal-assets[master]: https://github.com/nikrich/unreal-assets.git
 nilbuild/developer-roadmap[master]: https://github.com/nilbuild/developer-roadmap.git
 nilsherzig/LLocalSearch[main]: https://github.com/nilsherzig/LLocalSearch.git
-NilsIrl/dockerc[trunk]: https://github.com/NilsIrl/dockerc.git
+nilsirl/dockerc[trunk]: https://github.com/nilsirl/dockerc.git
 ningshuliang/1-2-1-MNVTON[main]: https://github.com/ningshuliang/1-2-1-MNVTON.git
 NirDiamant/agents-towards-production[main]: https://github.com/NirDiamant/agents-towards-production.git
 NiteshBharadwaj/part-affinity[master]: https://github.com/NiteshBharadwaj/part-affinity.git
@@ -3005,7 +3013,7 @@ obgm/libcoap[develop]: https://github.com/obgm/libcoap.git
 OBKoro1/koro1FileHeader[master]: https://github.com/OBKoro1/koro1FileHeader.git
 obra/superpowers[main]: https://github.com/obra/superpowers.git
 obsidianmd/obsidian-skills[main]: https://github.com/obsidianmd/obsidian-skills.git
-oceanbase/oceanbase[master]: https://github.com/oceanbase/oceanbase.git
+oceanbase/oceanbase[develop]: https://github.com/oceanbase/oceanbase.git
 ocrmypdf/OCRmyPDF[main]: https://github.com/ocrmypdf/OCRmyPDF.git
 octo-models/octo[main]: https://github.com/octo-models/octo.git
 OctoMap/octomap[devel]: https://github.com/OctoMap/octomap.git
@@ -3091,6 +3099,12 @@ openai/transformer-debugger[main]: https://github.com/openai/transformer-debugge
 openai/universe[master]: https://github.com/openai/universe.git
 openai/whisper[main]: https://github.com/openai/whisper.git
 OpenAPITools/openapi-generator[master]: https://github.com/OpenAPITools/openapi-generator.git
+openarmx/openarmx_calibration[6.1_basic]: https://github.com/openarmx/openarmx_calibration.git
+openarmx/openarmx_description[6.0_basic]: https://github.com/openarmx/openarmx_description.git
+openarmx/openarmx_mujoco[6.0_basic]: https://github.com/openarmx/openarmx_mujoco.git
+openarmx/openarmx_ros2[6.0_basic]: https://github.com/openarmx/openarmx_ros2.git
+openarmx/openarmx_teleop_vr[6.0_basic]: https://github.com/openarmx/openarmx_teleop_vr.git
+openarmx/openarmx_vla[6.0_basic]: https://github.com/openarmx/openarmx_vla.git
 OpenBMB/ChatDev[main]: https://github.com/OpenBMB/ChatDev.git
 OpenBMB/MiniCPM-o[main]: https://github.com/OpenBMB/MiniCPM-o.git
 OpenBMB/ProAgent[main]: https://github.com/OpenBMB/ProAgent.git
@@ -4037,6 +4051,7 @@ taichi-dev/taichi_elements[master]: https://github.com/taichi-dev/taichi_element
 taki0112/BigGAN-Tensorflow[master]: https://github.com/taki0112/BigGAN-Tensorflow.git
 taki0112/Self-Attention-GAN-Tensorflow[master]: https://github.com/taki0112/Self-Attention-GAN-Tensorflow.git
 taki0112/StyleGAN-Tensorflow[master]: https://github.com/taki0112/StyleGAN-Tensorflow.git
+Taku-OS/taku-os[main]: https://github.com/Taku-OS/taku-os.git
 TAMS-Group/bio_ik[master]: https://github.com/TAMS-Group/bio_ik.git
 TAMS-Group/bio_ik_service[master]: https://github.com/TAMS-Group/bio_ik_service.git
 TAMS-Group/mtc_pour[master]: https://github.com/TAMS-Group/mtc_pour.git
@@ -4568,6 +4583,7 @@ X-LANCE/AniTalker[main]: https://github.com/X-LANCE/AniTalker.git
 X-PLUG/MobileAgent[main]: https://github.com/X-PLUG/MobileAgent.git
 X-Square-Robot/wall-x[main]: https://github.com/X-Square-Robot/wall-x.git
 X-Square-Robot/Xplanner[main]: https://github.com/X-Square-Robot/Xplanner.git
+X-Square-Robot/xr-harness[main]: https://github.com/X-Square-Robot/xr-harness.git
 x1xhlol/system-prompts-and-models-of-ai-tools[main]: https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools.git
 xai-org/grok-1[main]: https://github.com/xai-org/grok-1.git
 xai-org/grok-build[main]: https://github.com/xai-org/grok-build.git
@@ -4593,6 +4609,7 @@ XiaoMi/mace[master]: https://github.com/XiaoMi/mace.git
 XiaoMi/mace-models[master]: https://github.com/XiaoMi/mace-models.git
 XiaomingX/indie-hacker-tools-plus[main]: https://github.com/XiaomingX/indie-hacker-tools-plus.git
 XiaomiRobotics/Xiaomi-Robotics-0[main]: https://github.com/XiaomiRobotics/Xiaomi-Robotics-0.git
+XiaomiRobotics/Xiaomi-Robotics-2[main]: https://github.com/XiaomiRobotics/Xiaomi-Robotics-2.git
 xiaowei-hu/CycleGAN-tensorflow[master]: https://github.com/xiaowei-hu/CycleGAN-tensorflow.git
 xiaoxiaoxh/reactive_diffusion_policy[main]: https://github.com/xiaoxiaoxh/reactive_diffusion_policy.git
 xiaoxiaoxh/TactAR_APP[master]: https://github.com/xiaoxiaoxh/TactAR_APP.git
