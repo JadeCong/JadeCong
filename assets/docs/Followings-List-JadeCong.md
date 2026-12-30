@@ -278,6 +278,7 @@ DavidHDev: https://github.com/DavidHDev
 davidmalawey: https://github.com/davidmalawey
 davila7: https://github.com/davila7
 ddbourgin: https://github.com/ddbourgin
+debpalash: https://github.com/debpalash
 DeeLMind: https://github.com/DeeLMind
 deep-diver: https://github.com/deep-diver
 deepchem: https://github.com/deepchem
@@ -769,6 +770,7 @@ michaelyuancb: https://github.com/michaelyuancb
 micro-ROS: https://github.com/micro-ROS
 microfactorycom: https://github.com/microfactorycom
 microsoft: https://github.com/microsoft
+mimicduo: https://github.com/mimicduo
 mindsdb: https://github.com/mindsdb
 MineDojo: https://github.com/MineDojo
 mingukkang: https://github.com/mingukkang
@@ -851,6 +853,7 @@ neuralize-ai: https://github.com/neuralize-ai
 NeuronDance: https://github.com/NeuronDance
 newton-physics: https://github.com/newton-physics
 nextcloud: https://github.com/nextcloud
+nextlevelbuilder: https://github.com/nextlevelbuilder
 nexu-io: https://github.com/nexu-io
 ngrok: https://github.com/ngrok
 ngxson: https://github.com/ngxson
@@ -920,6 +923,7 @@ Open-X-Humanoid: https://github.com/Open-X-Humanoid
 OpenAgentPlatform: https://github.com/OpenAgentPlatform
 openai: https://github.com/openai
 OpenAPITools: https://github.com/OpenAPITools
+openarmx: https://github.com/openarmx
 OpenBB-finance: https://github.com/OpenBB-finance
 OpenBMB: https://github.com/OpenBMB
 openclaw: https://github.com/openclaw
@@ -954,6 +958,7 @@ opentiny: https://github.com/opentiny
 openverse-orca: https://github.com/openverse-orca
 openvla: https://github.com/openvla
 OpenVPN: https://github.com/OpenVPN
+openwaldo: https://github.com/openwaldo
 OpenWAM-Official: https://github.com/OpenWAM-Official
 OpenWhispr: https://github.com/OpenWhispr
 openworm: https://github.com/openworm
