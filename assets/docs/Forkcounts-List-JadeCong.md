@@ -11,6 +11,7 @@ JadeCong/AvatarGame-Unity[main]: https://github.com/JadeCong/AvatarGame-Unity.gi
 JadeCong/Awesome-Artificial-Intelligence[main]: https://github.com/JadeCong/Awesome-Artificial-Intelligence.git
   - fendouai: https://github.com/fendouai
 JadeCong/Awesome-Robot-Learning[main]: https://github.com/JadeCong/Awesome-Robot-Learning.git
+  - fendouai: https://github.com/fendouai
   - FreezeSoul: https://github.com/FreezeSoul
   - GhostDragon9889: https://github.com/GhostDragon9889
   - JiahongWu1995: https://github.com/JiahongWu1995
