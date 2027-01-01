@@ -280,6 +280,7 @@ apollographql/apollo-server[main]: https://github.com/apollographql/apollo-serve
 apollographql/react-apollo[master]: https://github.com/apollographql/react-apollo.git
 appcypher/awesome-mcp-servers[main]: https://github.com/appcypher/awesome-mcp-servers.git
 apple-aiml-research/ml-depth-pro[main]: https://github.com/apple-aiml-research/ml-depth-pro.git
+apple-aiml-research/ml-depth-pro-2[main]: https://github.com/apple-aiml-research/ml-depth-pro-2.git
 apple-aiml-research/ml-fastvlm[main]: https://github.com/apple-aiml-research/ml-fastvlm.git
 apple-aiml-research/ml-halo[main]: https://github.com/apple-aiml-research/ml-halo.git
 apple-aiml-research/ml-matrix3d[main]: https://github.com/apple-aiml-research/ml-matrix3d.git
@@ -436,6 +437,8 @@ bcicen/ctop[master]: https://github.com/bcicen/ctop.git
 bcmi/Light-A-Video[main]: https://github.com/bcmi/Light-A-Video.git
 bear-ty/MooM[main]: https://github.com/bear-ty/MooM.git
 Beat-in-our-hearts/EMR[main]: https://github.com/Beat-in-our-hearts/EMR.git
+BEHAVIOR-Humanoid/BEHAVIOR-Humanoid[main]: https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid.git
+BEHAVIOR-Humanoid/BEHAVIOR-Humanoid-Policy[main]: https://github.com/BEHAVIOR-Humanoid/BEHAVIOR-Humanoid-Policy.git
 behavior-robot-suite/brs-algo[main]: https://github.com/behavior-robot-suite/brs-algo.git
 behavior-robot-suite/brs-ctrl[main]: https://github.com/behavior-robot-suite/brs-ctrl.git
 BeingBeyond/Being-H[main]: https://github.com/BeingBeyond/Being-H.git
@@ -455,7 +458,7 @@ BerkeleyAutomation/HIL-MT[master]: https://github.com/BerkeleyAutomation/HIL-MT.
 BerkeleyAutomation/robodm[main]: https://github.com/BerkeleyAutomation/robodm.git
 berndporr/iir1[master]: https://github.com/berndporr/iir1.git
 BerriAI/litellm[main]: https://github.com/BerriAI/litellm.git
-bestony/logoly[master]: https://github.com/bestony/logoly.git
+bestony/logoly[main]: https://github.com/bestony/logoly.git
 bharathgs/Awesome-pytorch-list[master]: https://github.com/bharathgs/Awesome-pytorch-list.git
 bharatm11/Geomagic_Touch_ROS_Drivers[hydro-devel]: https://github.com/bharatm11/Geomagic_Touch_ROS_Drivers.git
 bhaskatripathi/Text2Diagram[main]: https://github.com/bhaskatripathi/Text2Diagram.git
@@ -521,7 +524,7 @@ buaacyw/MeshAnything[main]: https://github.com/buaacyw/MeshAnything.git
 bugst/go-serial[master]: https://github.com/bugst/go-serial.git
 BuilderIO/gpt-crawler[main]: https://github.com/BuilderIO/gpt-crawler.git
 BuilderIO/micro-agent[main]: https://github.com/BuilderIO/micro-agent.git
-bulletphysics/bullet3[master]: https://github.com/bulletphysics/bullet3.git
+bulletphysics/bullet4[main]: https://github.com/bulletphysics/bullet4.git
 bulletphysics/pybullet_robots[master]: https://github.com/bulletphysics/pybullet_robots.git
 buresdv/Cork[main]: https://github.com/buresdv/Cork.git
 Buzz-Beater/EgoTaskQA[main]: https://github.com/Buzz-Beater/EgoTaskQA.git
@@ -544,7 +547,6 @@ bytedance/pasa[main]: https://github.com/bytedance/pasa.git
 bytedance/Sa2VA[main]: https://github.com/bytedance/Sa2VA.git
 bytedance/sonic[main]: https://github.com/bytedance/sonic.git
 bytedance/UI-TARS[main]: https://github.com/bytedance/UI-TARS.git
-bytedance/UI-TARS-desktop[main]: https://github.com/bytedance/UI-TARS-desktop.git
 bytedance/WildDoc[master]: https://github.com/bytedance/WildDoc.git
 bytedance/X-Dyna[main]: https://github.com/bytedance/X-Dyna.git
 cactus-compute/jacobi[main]: https://github.com/cactus-compute/jacobi.git
@@ -1518,6 +1520,8 @@ greensock/GSAP[master]: https://github.com/greensock/GSAP.git
 greensock/gsap-skills[main]: https://github.com/greensock/gsap-skills.git
 grisoon/DreamActor-M1[main]: https://github.com/grisoon/DreamActor-M1.git
 groundingpi/GroundingPI[main]: https://github.com/groundingpi/GroundingPI.git
+GrowingGit/GitHub-Chinese-Top-Charts[master]: https://github.com/GrowingGit/GitHub-Chinese-Top-Charts.git
+GrowingGit/GitHub-English-Top-Charts[main]: https://github.com/GrowingGit/GitHub-English-Top-Charts.git
 grpc/grpc[master]: https://github.com/grpc/grpc.git
 gsa-tts-archived/ai.gov[main]: https://github.com/gsa-tts-archived/ai.gov.git
 GT-RIPL/Awesome-LLM-Robotics[main]: https://github.com/GT-RIPL/Awesome-LLM-Robotics.git
@@ -1760,6 +1764,7 @@ hybridgroup/cylon-rapiro[master]: https://github.com/hybridgroup/cylon-rapiro.gi
 HybridRobotics/berkeley-humanoid-lite[main]: https://github.com/HybridRobotics/berkeley-humanoid-lite.git
 HybridRobotics/Ego-VCP[main]: https://github.com/HybridRobotics/Ego-VCP.git
 HybridRobotics/isaac_berkeley_humanoid[main]: https://github.com/HybridRobotics/isaac_berkeley_humanoid.git
+HybridRobotics/supersafe[main]: https://github.com/HybridRobotics/supersafe.git
 HybridRobotics/whole_body_tracking[main]: https://github.com/HybridRobotics/whole_body_tracking.git
 hydecorp/hydejack[master]: https://github.com/hydecorp/hydejack.git
 hydecorp/hydejack-site[master]: https://github.com/hydecorp/hydejack-site.git
@@ -4559,6 +4564,7 @@ worldcoin/idkit-js[main]: https://github.com/worldcoin/idkit-js.git
 WorldModelBench-Team/WorldModelBench[main]: https://github.com/WorldModelBench-Team/WorldModelBench.git
 wow-world-model/wow-world-model[main]: https://github.com/wow-world-model/wow-world-model.git
 WPI-AIM/ros_geomagic[master]: https://github.com/WPI-AIM/ros_geomagic.git
+wrong-nebula/sculta[main]: https://github.com/wrong-nebula/sculta.git
 wsdjeg/SpaceVim[master]: https://github.com/wsdjeg/SpaceVim.git
 wshobson/agents[main]: https://github.com/wshobson/agents.git
 wuhaoran6/openRobotics[master]: https://github.com/wuhaoran6/openRobotics.git
