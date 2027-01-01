@@ -141,6 +141,7 @@ bbycroft: https://github.com/bbycroft
 bcmi: https://github.com/bcmi
 bdaiinstitute: https://github.com/bdaiinstitute
 bearpaw: https://github.com/bearpaw
+BEHAVIOR-Humanoid: https://github.com/BEHAVIOR-Humanoid
 behavior-robot-suite: https://github.com/behavior-robot-suite
 BeingBeyond: https://github.com/BeingBeyond
 BEPb: https://github.com/BEPb
@@ -473,6 +474,7 @@ gravitational: https://github.com/gravitational
 Graylab: https://github.com/Graylab
 greensock: https://github.com/greensock
 groundingpi: https://github.com/groundingpi
+GrowingGit: https://github.com/GrowingGit
 grpc: https://github.com/grpc
 GuanxingLu: https://github.com/GuanxingLu
 h2oai: https://github.com/h2oai
@@ -1466,6 +1468,7 @@ wkentaro: https://github.com/wkentaro
 worldarena: https://github.com/worldarena
 worldcoin: https://github.com/worldcoin
 wow-world-model: https://github.com/wow-world-model
+wrong-nebula: https://github.com/wrong-nebula
 wshobson: https://github.com/wshobson
 wuphilipp: https://github.com/wuphilipp
 wwj718: https://github.com/wwj718
